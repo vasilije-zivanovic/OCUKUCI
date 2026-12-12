@@ -1,0 +1,62 @@
+[gd_scene format=3 uid="uid://pyil0h5duqh7"]
+
+[ext_resource type="Theme" uid="uid://dwt8h2w7x2gtk" path="res://Misc/computer.tres" id="1_8xw0j"]
+[ext_resource type="Script" uid="uid://rgmy8ga7p1by" path="res://Scripts/Windows/download_manager.gd" id="2_xq1ux"]
+
+[node name="DownloadManager" type="Panel" unique_id=834333463 node_paths=PackedStringArray("progress_bar")]
+offset_left = 256.0
+offset_top = 160.0
+offset_right = 696.0
+offset_bottom = 400.0
+theme = ExtResource("1_8xw0j")
+script = ExtResource("2_xq1ux")
+progress_bar = NodePath("ProgressBar")
+
+[node name="Title" type="Label" parent="." unique_id=742608365]
+layout_mode = 0
+offset_left = 8.0
+offset_right = 96.0
+offset_bottom = 16.0
+theme = ExtResource("1_8xw0j")
+text = "Download Manager"
+
+[node name="Close" type="Button" parent="." unique_id=918603638]
+layout_mode = 0
+offset_left = 424.0
+offset_top = -8.0
+offset_right = 442.0
+offset_bottom = 15.0
+theme = ExtResource("1_8xw0j")
+theme_type_variation = &"FlatButton"
+text = "x"
+flat = true
+
+[node name="ProgressBar" type="ProgressBar" parent="." unique_id=2078322780]
+layout_mode = 0
+offset_left = 165.0
+offset_top = 56.0
+offset_right = 391.0
+offset_bottom = 77.0
+
+[node name="Label" type="Label" parent="." unique_id=2090907641]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 24.0
+offset_right = 215.0
+offset_bottom = 40.0
+text = "1 download in progress"
+
+[node name="Label2" type="Label" parent="." unique_id=1595659565]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 54.0
+offset_right = 160.0
+offset_bottom = 75.0
+theme_override_font_sizes/font_size = 14
+text = "antivirus.appimage"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]
+[connection signal="pressed" from="Close" to="." method="_on_close_pressed"]

@@ -1,0 +1,54 @@
+extends TabBar
+class_name TabHandler
+
+@onready var scene = preload("uid://dueys7n1vqagb")
+@export var dir : Control
+@export var game_manager : GameManager
+
+var windows = []
+
+func window_exists(n: String):
+	for window in windows:
+		if window.name == n:
+			return true
+	return false
+
+func new_tab(n: String, icon: Texture2D, sc):
+	if (window_exists(n)): return
+	
+	var window : WindowHandler = sc.instantiate()
+	window.name = n
+	
+	window.tab_handler = self 
+	window.game_manager = game_manager
+	window.visible = false
+	
+	windows.append(window)
+	dir.add_child.call_deferred(window)
+	add_tab(n,icon)
+	
+	current_tab = windows.size()-1
+
+func close_all():
+	for window in windows:
+		window.visible = false
+
+func delete_tab(tab):
+	var pid = windows.find(tab)
+	if current_tab == pid:
+		close_all()
+	
+	remove_tab(pid)
+	windows.remove_at(pid)
+	tab.queue_free()
+
+func _on_tab_changed(tab: int) -> void:
+	close_all()
+	if tab != -1:
+		windows[tab].visible = true
+
+func _on_tab_close_pressed(tab: int) -> void:
+	if (tab > windows.size()):
+		return
+	var t : WindowHandler = windows[tab]
+	t.close()

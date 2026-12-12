@@ -1,0 +1,29 @@
+[gd_resource type="Theme" format=3 uid="uid://dwt8h2w7x2gtk"]
+
+[ext_resource type="FontFile" uid="uid://ycnrcug0m5se" path="res://Misc/VCR_OSD_MONO_1.001.ttf" id="1_pyo8r"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_758dx"]
+bg_color = Color(0.83984375, 0.83984375, 0.83984375, 1)
+border_width_top = 16
+corner_detail = 1
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8xw0j"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6ysdw"]
+bg_color = Color(0.74609375, 1, 0.4921875, 1)
+
+[resource]
+default_font = ExtResource("1_pyo8r")
+Button/colors/font_color = Color(0, 0, 0, 1)
+Label/colors/font_color = Color(0, 0, 0, 1)
+Panel/styles/panel = SubResource("StyleBoxFlat_758dx")
+ProgressBar/colors/font_color = Color(0, 0, 0, 1)
+ProgressBar/styles/background = SubResource("StyleBoxFlat_8xw0j")
+ProgressBar/styles/fill = SubResource("StyleBoxFlat_6ysdw")
+TabBar/constants/icon_max_width = 20
+TabBar/constants/tab_separation = 10

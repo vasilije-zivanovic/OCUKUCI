@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://dueys7n1vqagb"]
+
+[ext_resource type="Theme" uid="uid://dwt8h2w7x2gtk" path="res://Misc/computer.tres" id="1_gi2jj"]
+[ext_resource type="Script" uid="uid://b30ufogx757c5" path="res://Scripts/WindowManager/window_handler.gd" id="2_po8vx"]
+
+[node name="Panel" type="Panel" unique_id=834333463]
+offset_left = 256.0
+offset_top = 160.0
+offset_right = 696.0
+offset_bottom = 400.0
+theme = ExtResource("1_gi2jj")
+script = ExtResource("2_po8vx")
+
+[node name="Title" type="Label" parent="." unique_id=742608365]
+layout_mode = 0
+offset_left = 8.0
+offset_right = 96.0
+offset_bottom = 16.0
+theme = ExtResource("1_gi2jj")
+text = "aaaa"
+
+[node name="Close" type="Button" parent="." unique_id=918603638]
+layout_mode = 0
+offset_left = 424.0
+offset_top = -8.0
+offset_right = 442.0
+offset_bottom = 15.0
+theme = ExtResource("1_gi2jj")
+theme_type_variation = &"FlatButton"
+text = "x"
+flat = true
+
+[connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]
+[connection signal="pressed" from="Close" to="." method="_on_close_pressed"]
