@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://fryqodnmmk2t"]
+
+[ext_resource type="Script" uid="uid://b3go6xbe84fjs" path="res://Scripts/virus.gd" id="1_bpj0h"]
+
+[node name="Virus" type="Node2D" unique_id=947811970]
+script = ExtResource("1_bpj0h")
+
+[node name="EffectTimer" type="Timer" parent="." unique_id=1034183603]
+wait_time = 30.0
+one_shot = true
+
+[node name="MinorTimer" type="Timer" parent="." unique_id=352055660]
+
+[node name="SeverityIncreaseTimer" type="Timer" parent="." unique_id=916314786]
+wait_time = 5.0
+
+[connection signal="timeout" from="EffectTimer" to="." method="_on_effect_timer_timeout"]
+[connection signal="timeout" from="MinorTimer" to="." method="_on_minor_timer_timeout"]
+[connection signal="timeout" from="SeverityIncreaseTimer" to="." method="_on_severity_increase_timer_timeout"]

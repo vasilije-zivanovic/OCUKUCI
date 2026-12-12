@@ -1,0 +1,61 @@
+[gd_scene format=3 uid="uid://c4mvvle4urclw"]
+
+[ext_resource type="PackedScene" uid="uid://dueys7n1vqagb" path="res://Scenes/Windows/testwindow.tscn" id="1_8c1yy"]
+[ext_resource type="Script" uid="uid://c6hxfkp4iwg77" path="res://Scripts/Windows/popup.gd" id="2_jn5rv"]
+[ext_resource type="Texture2D" uid="uid://b2uduwicv1ri2" path="res://Sprites/warning-068yrszxybbvqk63jdzzk6.webp" id="2_r42mk"]
+[ext_resource type="Theme" uid="uid://dwt8h2w7x2gtk" path="res://Misc/computer.tres" id="3_jn5rv"]
+
+[node name="Urgent Message" unique_id=834333463 instance=ExtResource("1_8c1yy")]
+offset_bottom = 304.0
+script = ExtResource("2_jn5rv")
+max_x = 400
+max_y = 300
+min_x = 8
+min_y = 8
+
+[node name="Title" parent="." index="0" unique_id=742608365]
+text = "Urgent Message!"
+
+[node name="Warning068Yrszxybbvqk63Jdzzk6" type="Sprite2D" parent="." index="2" unique_id=923569544]
+position = Vector2(40, 62)
+scale = Vector2(0.093749985, 0.08593751)
+texture = ExtResource("2_r42mk")
+
+[node name="Title2" type="Label" parent="." index="3" unique_id=590061580]
+layout_mode = 0
+offset_left = 72.0
+offset_top = 32.0
+offset_right = 400.0
+offset_bottom = 91.0
+theme = ExtResource("3_jn5rv")
+theme_override_font_sizes/font_size = 19
+text = "ytour comptuer has virus"
+vertical_alignment = 1
+autowrap_mode = 2
+clip_text = true
+
+[node name="Button" type="Button" parent="." index="4" unique_id=926504071]
+layout_mode = 0
+offset_left = 88.0
+offset_top = 104.0
+offset_right = 184.0
+offset_bottom = 136.0
+theme = ExtResource("3_jn5rv")
+text = "ok"
+
+[node name="Button2" type="Button" parent="." index="5" unique_id=1177172191]
+layout_mode = 0
+offset_left = 256.0
+offset_top = 104.0
+offset_right = 352.0
+offset_bottom = 136.0
+theme = ExtResource("3_jn5rv")
+text = "yay"
+
+[node name="Timer" type="Timer" parent="." index="6" unique_id=2145266196]
+wait_time = 8.0
+one_shot = true
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

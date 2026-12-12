@@ -33,6 +33,7 @@ func new_tab(n: String, icon: Texture2D, sc):
 	add_tab(n,icon)
 	
 	current_tab = windows.size()-1
+	return window
 
 func close_all():
 	for window in windows:

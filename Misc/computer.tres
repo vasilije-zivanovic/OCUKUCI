@@ -23,7 +23,7 @@ bg_color = Color(0.74609375, 1, 0.4921875, 1)
 
 [resource]
 default_font = ExtResource("1_pyo8r")
-Button/colors/font_color = Color(0, 0, 0, 1)
+Button/colors/font_color = Color(1, 1, 1, 1)
 Label/colors/font_color = Color(0, 0, 0, 1)
 Panel/styles/panel = SubResource("StyleBoxFlat_758dx")
 ProgressBar/colors/font_color = Color(0, 0, 0, 1)

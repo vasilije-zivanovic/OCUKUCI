@@ -5,12 +5,14 @@
 [ext_resource type="Theme" uid="uid://dwt8h2w7x2gtk" path="res://Misc/computer.tres" id="2_hgxtn"]
 [ext_resource type="Texture2D" uid="uid://0suufappw8ln" path="res://Sprites/ctop.png" id="4_dsvrn"]
 
-[node name="CTop" unique_id=834333463 node_paths=PackedStringArray("cpu_bar", "ram_bar", "disk_bar") instance=ExtResource("1_jy4oe")]
-offset_bottom = 280.0
+[node name="CTop" unique_id=834333463 node_paths=PackedStringArray("cpu_bar", "ram_bar", "disk_bar", "temp_bar", "integrity_bar") instance=ExtResource("1_jy4oe")]
+offset_bottom = 317.0
 script = ExtResource("2_dsvrn")
 cpu_bar = NodePath("CPU")
 ram_bar = NodePath("RAM")
 disk_bar = NodePath("DISK")
+temp_bar = NodePath("FAN")
+integrity_bar = NodePath("INTEGRITY")
 
 [node name="Title" parent="." index="0" unique_id=742608365]
 offset_left = 24.0
@@ -98,3 +100,20 @@ vertical_alignment = 1
 position = Vector2(14.296878, 16)
 scale = Vector2(0.29627413, 0.30310997)
 texture = ExtResource("4_dsvrn")
+
+[node name="INTEGRITY" type="ProgressBar" parent="." index="7" unique_id=2057309546]
+layout_mode = 0
+offset_left = 201.0
+offset_top = 119.0
+offset_right = 337.0
+offset_bottom = 142.0
+
+[node name="Title2" type="Label" parent="INTEGRITY" index="0" unique_id=656812853]
+layout_mode = 0
+offset_left = -93.0
+offset_right = -8.0
+offset_bottom = 23.0
+theme = ExtResource("2_hgxtn")
+text = "INTEGRITY"
+horizontal_alignment = 2
+vertical_alignment = 1

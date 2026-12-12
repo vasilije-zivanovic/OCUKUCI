@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://b4r8xj1befgx1"]
+
+[ext_resource type="PackedScene" uid="uid://dueys7n1vqagb" path="res://Scenes/Windows/testwindow.tscn" id="1_p12eb"]
+
+[node name="Panel" unique_id=834333463 instance=ExtResource("1_p12eb")]

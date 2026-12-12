@@ -58,6 +58,22 @@ text = "antivirus.appimage"
 horizontal_alignment = 1
 vertical_alignment = 1
 
+[node name="CheckButton" type="CheckButton" parent="." unique_id=382465735]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 95.0
+offset_right = 54.0
+offset_bottom = 119.0
+
+[node name="Label3" type="Label" parent="." unique_id=1003754058]
+layout_mode = 0
+offset_left = 54.0
+offset_top = 98.0
+offset_right = 439.0
+offset_bottom = 114.0
+text = "boost speed (increases resource usage)"
+
 [connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
 [connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]
 [connection signal="pressed" from="Close" to="." method="_on_close_pressed"]
+[connection signal="toggled" from="CheckButton" to="." method="_on_check_button_toggled"]
