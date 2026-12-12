@@ -14,17 +14,17 @@ script = ExtResource("2_po8vx")
 [node name="Title" type="Label" parent="." unique_id=742608365]
 layout_mode = 0
 offset_left = 8.0
+offset_top = 8.0
 offset_right = 96.0
-offset_bottom = 16.0
+offset_bottom = 24.0
 theme = ExtResource("1_gi2jj")
 text = "aaaa"
 
 [node name="Close" type="Button" parent="." unique_id=918603638]
 layout_mode = 0
-offset_left = 424.0
-offset_top = -8.0
-offset_right = 442.0
-offset_bottom = 15.0
+offset_left = 416.0
+offset_right = 434.0
+offset_bottom = 23.0
 theme = ExtResource("1_gi2jj")
 theme_type_variation = &"FlatButton"
 text = "x"

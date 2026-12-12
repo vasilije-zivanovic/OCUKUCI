@@ -4,11 +4,11 @@
 [ext_resource type="Texture2D" uid="uid://bi0ukwwqn127q" path="res://Sprites/2702270891_5a14126f79_b.jpg" id="1_rv12c"]
 [ext_resource type="Theme" uid="uid://dwt8h2w7x2gtk" path="res://Misc/computer.tres" id="2_rv12c"]
 [ext_resource type="Script" uid="uid://qrtdjm8kpl43" path="res://Scripts/WindowManager/tab_handler.gd" id="3_cth8c"]
-[ext_resource type="Texture2D" uid="uid://vi3pgd4q4dc" path="res://Sprites/kwin.svg" id="5_y865a"]
+[ext_resource type="Texture2D" uid="uid://0suufappw8ln" path="res://Sprites/ctop.png" id="5_iy2f8"]
 [ext_resource type="Script" uid="uid://cbtvst1t8c2vg" path="res://Scripts/WindowManager/app.gd" id="6_iy2f8"]
 [ext_resource type="Texture2D" uid="uid://grteokh53rna" path="res://Sprites/icon.svg" id="7_iy2f8"]
 
-[node name="Computah" type="Control" unique_id=2000798530 node_paths=PackedStringArray("download_timer")]
+[node name="Computah" type="Control" unique_id=2000798530 node_paths=PackedStringArray("download_timer", "passive_usage_timer")]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -17,6 +17,7 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_iy2f8")
 download_timer = NodePath("DownloadTimer")
+passive_usage_timer = NodePath("PassiveUsageTimer")
 progress_gain = 1
 
 [node name="Wallpaper" type="Sprite2D" parent="." unique_id=280772685]
@@ -26,9 +27,10 @@ texture = ExtResource("1_rv12c")
 
 [node name="Taskbar" type="Panel" parent="." unique_id=1227136592]
 layout_mode = 0
+offset_left = -8.0
 offset_top = 496.0
-offset_right = 960.0
-offset_bottom = 540.0
+offset_right = 976.0
+offset_bottom = 552.0
 theme = ExtResource("2_rv12c")
 
 [node name="TabBar" type="TabBar" parent="Taskbar" unique_id=1280143962 node_paths=PackedStringArray("dir", "game_manager")]
@@ -65,9 +67,11 @@ offset_bottom = 320.0
 
 [node name="App" type="TextureButton" parent="Apps" unique_id=616470348 node_paths=PackedStringArray("tab_handler")]
 layout_mode = 2
-texture_normal = ExtResource("5_y865a")
+texture_normal = ExtResource("5_iy2f8")
 script = ExtResource("6_iy2f8")
 tab_handler = NodePath("../../Taskbar/TabBar")
+app_name = "CTop"
+window_path = "res://Scenes/Windows/task_manager.tscn"
 
 [node name="App2" type="TextureButton" parent="Apps" unique_id=418882467 node_paths=PackedStringArray("tab_handler")]
 layout_mode = 2
@@ -76,6 +80,9 @@ script = ExtResource("6_iy2f8")
 tab_handler = NodePath("../../Taskbar/TabBar")
 app_name = "test 4"
 window_path = "res://Scenes/Windows/download_manager.tscn"
+
+[node name="PassiveUsageTimer" type="Timer" parent="." unique_id=785401345]
+wait_time = 4.0
 
 [connection signal="download_progress" from="." to="." method="_on_download_progress"]
 [connection signal="tab_changed" from="Taskbar/TabBar" to="Taskbar/TabBar" method="_on_tab_changed"]

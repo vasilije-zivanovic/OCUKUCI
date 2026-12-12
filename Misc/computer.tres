@@ -4,8 +4,12 @@
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_758dx"]
 bg_color = Color(0.83984375, 0.83984375, 0.83984375, 1)
-border_width_top = 16
-corner_detail = 1
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.5390625, 0.5390625, 0.5390625, 1)
+shadow_size = 10
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8xw0j"]
 bg_color = Color(0.6, 0.6, 0.6, 0)
@@ -23,6 +27,9 @@ Button/colors/font_color = Color(0, 0, 0, 1)
 Label/colors/font_color = Color(0, 0, 0, 1)
 Panel/styles/panel = SubResource("StyleBoxFlat_758dx")
 ProgressBar/colors/font_color = Color(0, 0, 0, 1)
+ProgressBar/colors/font_outline_color = Color(0, 0, 0, 1)
+ProgressBar/constants/outline_size = 0
+ProgressBar/font_sizes/font_size = 16
 ProgressBar/styles/background = SubResource("StyleBoxFlat_8xw0j")
 ProgressBar/styles/fill = SubResource("StyleBoxFlat_6ysdw")
 TabBar/constants/icon_max_width = 20

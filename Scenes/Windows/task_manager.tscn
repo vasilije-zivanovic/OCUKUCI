@@ -3,6 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://dueys7n1vqagb" path="res://Scenes/Windows/testwindow.tscn" id="1_jy4oe"]
 [ext_resource type="Script" uid="uid://cwx81rdynxgmv" path="res://Scripts/Windows/task_manager.gd" id="2_dsvrn"]
 [ext_resource type="Theme" uid="uid://dwt8h2w7x2gtk" path="res://Misc/computer.tres" id="2_hgxtn"]
+[ext_resource type="Texture2D" uid="uid://0suufappw8ln" path="res://Sprites/ctop.png" id="4_dsvrn"]
 
 [node name="CTop" unique_id=834333463 node_paths=PackedStringArray("cpu_bar", "ram_bar", "disk_bar") instance=ExtResource("1_jy4oe")]
 offset_bottom = 280.0
@@ -12,7 +13,18 @@ ram_bar = NodePath("RAM")
 disk_bar = NodePath("DISK")
 
 [node name="Title" parent="." index="0" unique_id=742608365]
+offset_left = 24.0
+offset_right = 112.0
 text = "CTop"
+
+[node name="Title" type="Label" parent="Title" index="0" unique_id=630216000]
+layout_mode = 0
+offset_top = 16.0
+offset_right = 47.0
+offset_bottom = 21.0
+theme = ExtResource("2_hgxtn")
+theme_override_font_sizes/font_size = 5
+text = "Not written in C"
 
 [node name="CPU" type="ProgressBar" parent="." index="2" unique_id=2063170423]
 layout_mode = 0
@@ -81,3 +93,8 @@ theme = ExtResource("2_hgxtn")
 text = "FAN"
 horizontal_alignment = 2
 vertical_alignment = 1
+
+[node name="Logo" type="Sprite2D" parent="." index="6" unique_id=1332541413]
+position = Vector2(14.296878, 16)
+scale = Vector2(0.29627413, 0.30310997)
+texture = ExtResource("4_dsvrn")

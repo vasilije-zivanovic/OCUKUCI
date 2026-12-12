@@ -14,18 +14,19 @@ progress_bar = NodePath("ProgressBar")
 
 [node name="Title" type="Label" parent="." unique_id=742608365]
 layout_mode = 0
-offset_left = 8.0
-offset_right = 96.0
-offset_bottom = 16.0
+offset_left = 10.0
+offset_top = 8.0
+offset_right = 160.0
+offset_bottom = 24.0
 theme = ExtResource("1_8xw0j")
 text = "Download Manager"
 
 [node name="Close" type="Button" parent="." unique_id=918603638]
 layout_mode = 0
-offset_left = 424.0
-offset_top = -8.0
-offset_right = 442.0
-offset_bottom = 15.0
+offset_left = 419.0
+offset_top = -3.0
+offset_right = 437.0
+offset_bottom = 20.0
 theme = ExtResource("1_8xw0j")
 theme_type_variation = &"FlatButton"
 text = "x"
@@ -33,25 +34,25 @@ flat = true
 
 [node name="ProgressBar" type="ProgressBar" parent="." unique_id=2078322780]
 layout_mode = 0
-offset_left = 165.0
-offset_top = 56.0
-offset_right = 391.0
-offset_bottom = 77.0
+offset_left = 167.0
+offset_top = 64.0
+offset_right = 393.0
+offset_bottom = 87.0
 
 [node name="Label" type="Label" parent="." unique_id=2090907641]
 layout_mode = 0
-offset_left = 8.0
-offset_top = 24.0
-offset_right = 215.0
-offset_bottom = 40.0
+offset_left = 10.0
+offset_top = 32.0
+offset_right = 217.0
+offset_bottom = 48.0
 text = "1 download in progress"
 
 [node name="Label2" type="Label" parent="." unique_id=1595659565]
 layout_mode = 0
-offset_left = 8.0
-offset_top = 54.0
-offset_right = 160.0
-offset_bottom = 75.0
+offset_left = 10.0
+offset_top = 62.0
+offset_right = 162.0
+offset_bottom = 83.0
 theme_override_font_sizes/font_size = 14
 text = "antivirus.appimage"
 horizontal_alignment = 1

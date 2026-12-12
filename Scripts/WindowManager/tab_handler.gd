@@ -8,13 +8,18 @@ class_name TabHandler
 var windows = []
 
 func window_exists(n: String):
+	var i = 0
 	for window in windows:
 		if window.name == n:
-			return true
-	return false
+			return i
+		i+=1
+	return -1
 
 func new_tab(n: String, icon: Texture2D, sc):
-	if (window_exists(n)): return
+	var exists = window_exists(n)
+	if (exists != -1): 
+		current_tab = exists 
+		return;
 	
 	var window : WindowHandler = sc.instantiate()
 	window.name = n
