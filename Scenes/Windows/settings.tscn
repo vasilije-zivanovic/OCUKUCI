@@ -1,5 +1,52 @@
 [gd_scene format=3 uid="uid://b4r8xj1befgx1"]
 
 [ext_resource type="PackedScene" uid="uid://dueys7n1vqagb" path="res://Scenes/Windows/testwindow.tscn" id="1_p12eb"]
+[ext_resource type="Script" uid="uid://1hep4un16gyn" path="res://Scripts/Windows/settings.gd" id="2_i2aop"]
+[ext_resource type="Theme" uid="uid://dwt8h2w7x2gtk" path="res://Misc/computer.tres" id="2_strx4"]
 
 [node name="Panel" unique_id=834333463 instance=ExtResource("1_p12eb")]
+script = ExtResource("2_i2aop")
+wallpapers = {
+"alien gambit": "res://Sprites/wallpapers/alien_gambit.png",
+"default": "res://Sprites/wallpapers/grass.jpg",
+"godo": "res://Sprites/wallpapers/godo.png",
+"metropolitan": "res://Sprites/wallpapers/metropolitan.png"
+}
+
+[node name="OptionButton" type="OptionButton" parent="." index="2" unique_id=771335305]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 80.0
+offset_right = 176.0
+offset_bottom = 100.0
+theme = ExtResource("2_strx4")
+
+[node name="WallpaperFlavor" type="Label" parent="." index="3" unique_id=675431648]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 56.0
+offset_right = 104.0
+offset_bottom = 72.0
+theme = ExtResource("2_strx4")
+text = "wallpaper"
+
+[node name="Title3" type="Label" parent="." index="4" unique_id=949410538]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 200.0
+offset_right = 157.0
+offset_bottom = 216.0
+theme = ExtResource("2_strx4")
+text = "burekOS Meso 39"
+
+[node name="Title4" type="Label" parent="." index="5" unique_id=1439580277]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 216.0
+offset_right = 157.0
+offset_bottom = 232.0
+theme = ExtResource("2_strx4")
+theme_override_font_sizes/font_size = 8
+text = "no rights reserved"
+
+[connection signal="item_selected" from="OptionButton" to="." method="_on_option_button_item_selected"]

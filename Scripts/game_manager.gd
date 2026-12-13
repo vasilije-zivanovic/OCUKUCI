@@ -7,7 +7,7 @@ class_name GameManager
 @export var passive_usage_timer : Timer
 
 var progress = 0
-var integrity = 100
+@export var integrity = 100
 
 @export var status = {"cpu": 0, "ram": 0, "disk": 0, "temp": 0}
 var last_passive = {"cpu": 0, "ram": 0, "disk": 0, "temp": 0}
@@ -25,9 +25,17 @@ var infected = []
 @export var download_usage = 40
 @export var progress_gain = 5
 
+var game_ended = false
+@export var end_screen = "res://Scenes/end_screen.tscn"
+
 signal download_progress(progress)
 signal status_updated(status,integrity)
 signal start_infection(on)
+
+func end_game():
+	var init = load(end_screen).instantiate()
+	add_child(init)
+	game_ended = true
 
 func add_virus():
 	var sc = load(virus_scene)
@@ -47,6 +55,7 @@ func start_virus(virus):
 
 func cure_virus(from):
 	for virus in viruses:
+		if (!is_instance_valid(virus)): return
 		if virus.infecting == from:
 			infected.erase(virus.infecting)
 			virus.queue_free()
@@ -78,6 +87,9 @@ func _on_passive_usage_timer_timeout() -> void:
 		status[virus.resource] += virus.usage * virus.severity
 	if status.cpu > 90 or status.ram > 90 or status.disk > 90 or status.temp > 90:
 		integrity-=10
+		
+	if integrity <= 0 and !game_ended:
+		end_game()
 
 func _on_virus_timer_timeout() -> void:
 	$VirusTimer.start(randi_range(5,virus_maximum_delay))

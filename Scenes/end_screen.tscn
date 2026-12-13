@@ -1,0 +1,110 @@
+[gd_scene format=3 uid="uid://dh5yjkjhxhkmn"]
+
+[ext_resource type="Script" uid="uid://dabj5ydtjns0v" path="res://Scripts/game_over.gd" id="1_f2mtv"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5jits"]
+bg_color = Color(0.6, 0.007843138, 0, 0.69411767)
+
+[node name="Panel" type="ColorRect" unique_id=27272377]
+modulate = Color(1, 1, 1, 0)
+z_index = 6
+offset_right = 960.0
+offset_bottom = 540.0
+color = Color(0, 0, 0, 1)
+script = ExtResource("1_f2mtv")
+
+[node name="Panel" type="Panel" parent="." unique_id=450801196]
+layout_mode = 1
+offset_left = 320.0
+offset_top = 64.0
+offset_right = 640.0
+offset_bottom = 472.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_5jits")
+
+[node name="Label" type="Label" parent="Panel" unique_id=1407900574]
+layout_mode = 0
+offset_right = 320.0
+offset_bottom = 23.0
+text = "GAME OVER GAME OVER GAME OVER GAME OVER"
+clip_text = true
+
+[node name="Label2" type="Label" parent="Panel" unique_id=1125183270]
+layout_mode = 0
+offset_top = 392.0
+offset_right = 320.0
+offset_bottom = 415.0
+text = "GAME OVER GAME OVER GAME OVER GAME OVER"
+clip_text = true
+
+[node name="Label3" type="Label" parent="Panel" unique_id=388469471]
+layout_mode = 0
+offset_top = 16.0
+offset_right = 16.0
+offset_bottom = 392.0
+text = "GAME OVER GAME OVER GAME OVER GAME OVER"
+autowrap_mode = 1
+clip_text = true
+
+[node name="Label4" type="Label" parent="Panel" unique_id=2139474025]
+layout_mode = 0
+offset_left = 304.0
+offset_top = 16.0
+offset_right = 320.0
+offset_bottom = 392.0
+text = "GAME OVER GAME OVER GAME OVER GAME OVER"
+autowrap_mode = 1
+clip_text = true
+
+[node name="Label5" type="Label" parent="Panel" unique_id=1759179187]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 72.0
+offset_right = 296.0
+offset_bottom = 119.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 24
+text = "YOUR FILES HAVE BEEN ENCRYPTED"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Label6" type="Label" parent="Panel" unique_id=222046495]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 123.0
+offset_right = 296.0
+offset_bottom = 136.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 10
+text = "good luck fixing it. we don't take bitcoin."
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Label6" type="Label" parent="Panel/Label6" unique_id=1946904335]
+layout_mode = 0
+offset_top = 29.0
+offset_right = 280.0
+offset_bottom = 98.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 10
+text = "all of yours files, documents, images, videos and databases have been encrypted. this paragraph serves no purpose and you should not be reading it, however thank you for reading it. you can stop reading now. press restart. lorem ipsum dolor sit."
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Restart" type="Button" parent="Panel" unique_id=1895745882]
+layout_mode = 0
+offset_left = 104.0
+offset_top = 248.0
+offset_right = 208.0
+offset_bottom = 280.0
+text = "restart"
+
+[node name="Exit" type="Button" parent="Panel" unique_id=1224449589]
+layout_mode = 0
+offset_left = 104.0
+offset_top = 288.0
+offset_right = 208.0
+offset_bottom = 320.0
+text = "quit"
+
+[connection signal="pressed" from="Panel/Restart" to="." method="_on_restart_pressed"]
+[connection signal="pressed" from="Panel/Exit" to="." method="_on_exit_pressed"]

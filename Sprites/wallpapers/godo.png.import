@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bi0ukwwqn127q"
-path="res://.godot/imported/2702270891_5a14126f79_b.jpg-7e0a29cb808b04065b9246a4f6378a34.ctex"
+uid="uid://04tvpceh8kua"
+path="res://.godot/imported/godo.png-21fbf4d8b169f4f11c4bc7deab3c0e58.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Sprites/2702270891_5a14126f79_b.jpg"
-dest_files=["res://.godot/imported/2702270891_5a14126f79_b.jpg-7e0a29cb808b04065b9246a4f6378a34.ctex"]
+source_file="res://Sprites/wallpapers/godo.png"
+dest_files=["res://.godot/imported/godo.png-21fbf4d8b169f4f11c4bc7deab3c0e58.ctex"]
 
 [params]
 
