@@ -60,7 +60,7 @@ func cure_virus(from):
 			infected.erase(virus.infecting)
 			virus.queue_free()
 
-# Called when the node enters the scene tree for the first time.
+# Called when the node enters the scene tree for the first time.dd
 func _ready() -> void:
 	download_timer.start()
 	passive_usage_timer.start()
