@@ -74,7 +74,7 @@ custom_minimum_size = Vector2(100, 30)
 custom_maximum_size = Vector2(100, 30)
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 0.08031243, 0.17749578, 1)
-text = "70ϑ"
+text = "60ϑ"
 
 [node name="Label" type="Label" parent="GridContainer/Scheduler" index="0" unique_id=2020644101]
 layout_mode = 0
@@ -90,7 +90,7 @@ custom_minimum_size = Vector2(100, 30)
 custom_maximum_size = Vector2(100, 30)
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 0.08031243, 0.17749578, 1)
-text = "70ϑ"
+text = "40ϑ"
 
 [node name="Label" type="Label" parent="GridContainer/Ethernet" index="0" unique_id=1846184750]
 layout_mode = 0

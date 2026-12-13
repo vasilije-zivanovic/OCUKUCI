@@ -45,7 +45,7 @@ func _on_effect_timer_timeout() -> void:
 	
 
 func _on_minor_timer_timeout() -> void:
-	$MinorTimer.start(randi_range(5,max_minor_time))
+	$MinorTimer.start(randi_range(2,max_minor_time))
 	
 	var chosen = randi_range(1,4)
 	match chosen:

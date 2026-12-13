@@ -13,6 +13,8 @@ scale = Vector2(0.17, 0.17)
 texture_normal = ExtResource("1_tn7re")
 stretch_mode = 0
 script = ExtResource("1_810vf")
+max_x = 800
+min_x = 220
 
 [node name="Error" type="AudioStreamPlayer" parent="." unique_id=631475115]
 stream = ExtResource("3_afvxm")

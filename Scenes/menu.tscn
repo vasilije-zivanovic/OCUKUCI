@@ -321,28 +321,14 @@ color = Color(0.8392157, 0.8392157, 0.8392157, 1)
 [node name="Title2" type="RichTextLabel" parent="Panel" unique_id=623083801]
 layout_mode = 0
 offset_left = 199.0
-offset_top = 78.0
+offset_top = 100.0
 offset_right = 495.0
-offset_bottom = 100.0
+offset_bottom = 122.0
 theme_override_colors/default_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/normal_font_size = 12
 text = "the installation and recovery assistant will now install"
 autowrap_mode = 2
 horizontal_alignment = 1
-
-[node name="Title4" type="RichTextLabel" parent="Panel" unique_id=668337185]
-layout_mode = 0
-offset_left = 199.0
-offset_top = 290.0
-offset_right = 495.0
-offset_bottom = 353.0
-theme_override_colors/default_color = Color(0, 0, 0, 1)
-theme_override_font_sizes/normal_font_size = 9
-text = "by installing this software you acknowledge that all currently connected storage media may be wiped and reformatted. burekOS is not liable for any data loss caused by this procedure.
-burekOS waives liability for any severe damages caused to the system during and after installation. burekOS does not guarantee a secure or reliable system"
-autowrap_mode = 2
-horizontal_alignment = 1
-vertical_alignment = 2
 
 [node name="Title" type="RichTextLabel" parent="Panel" unique_id=2069322136]
 layout_mode = 0
@@ -371,18 +357,136 @@ horizontal_alignment = 1
 [node name="Button" type="Button" parent="Panel" unique_id=1516928953]
 layout_mode = 0
 offset_left = 285.0
-offset_top = 166.0
+offset_top = 174.0
 offset_right = 399.0
-offset_bottom = 191.0
+offset_bottom = 199.0
 text = "play"
 
 [node name="Button2" type="Button" parent="Panel" unique_id=676166654]
 layout_mode = 0
 offset_left = 286.0
-offset_top = 203.0
+offset_top = 280.0
 offset_right = 400.0
-offset_bottom = 228.0
+offset_bottom = 305.0
 text = "quit"
+
+[node name="Button3" type="Button" parent="Panel" unique_id=347898854]
+layout_mode = 0
+offset_left = 286.0
+offset_top = 244.0
+offset_right = 400.0
+offset_bottom = 269.0
+text = "guide"
+
+[node name="SpinBox" type="SpinBox" parent="Panel" unique_id=677456755]
+layout_mode = 0
+offset_left = 286.0
+offset_top = 203.0
+offset_right = 349.5
+offset_bottom = 226.0
+theme_override_colors/up_icon_modulate = Color(0, 0, 0, 1)
+theme_override_colors/down_icon_modulate = Color(0, 0, 0, 1)
+min_value = 2.0
+max_value = 10.0
+value = 3.0
+rounded = true
+alignment = 1
+
+[node name="Label2" type="Label" parent="Panel" unique_id=1857191806]
+layout_mode = 0
+offset_left = 352.0
+offset_top = 207.0
+offset_right = 399.0
+offset_bottom = 222.0
+theme_override_font_sizes/font_size = 14
+text = "5 min"
+
+[node name="Panel2" type="Panel" parent="." unique_id=106681317]
+visible = false
+layout_mode = 0
+offset_left = 747.0
+offset_top = 110.0
+offset_right = 931.0
+offset_bottom = 427.0
+
+[node name="Label5" type="Label" parent="Panel2" unique_id=1982840043]
+layout_mode = 0
+offset_left = 5.0
+offset_top = 170.0
+offset_right = 181.0
+offset_bottom = 232.0
+theme_override_font_sizes/font_size = 11
+text = "a virus may choose to, after some time infecting a computer, embed itself in a program."
+autowrap_mode = 3
+
+[node name="Label4" type="Label" parent="Panel2" unique_id=2039804449]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 106.0
+offset_right = 178.0
+offset_bottom = 155.0
+theme_override_font_sizes/font_size = 11
+text = "whilst installing, your computer may use a large amount of CPU and RAM"
+autowrap_mode = 3
+
+[node name="Label2" type="Label" parent="Panel2" unique_id=70952961]
+layout_mode = 0
+offset_left = 5.0
+offset_top = 224.0
+offset_right = 181.0
+offset_bottom = 312.0
+theme_override_font_sizes/font_size = 11
+text = "to remove the virus from the computer, wait until it does so, and remove it from said program (by simply following instructions)"
+autowrap_mode = 3
+
+[node name="Label3" type="Label" parent="Panel2" unique_id=1757619818]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 64.0
+offset_right = 180.0
+offset_bottom = 113.0
+theme_override_font_sizes/font_size = 11
+text = "installation of atlast antivirus services may require up to 10 minutes"
+autowrap_mode = 3
+
+[node name="Label" type="Label" parent="Panel2" unique_id=1150967839]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 6.0
+offset_right = 180.0
+offset_bottom = 21.0
+theme_override_font_sizes/font_size = 14
+text = "atlast antivirus"
+horizontal_alignment = 1
+
+[node name="Label3" type="Label" parent="Panel2/Label" unique_id=1304928815]
+layout_mode = 0
+offset_top = 12.0
+offset_right = 176.0
+offset_bottom = 27.0
+theme_override_font_sizes/font_size = 10
+text = "user's guide"
+horizontal_alignment = 1
+
+[node name="Label2" type="Label" parent="Panel2/Label" unique_id=515128560]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 142.0
+offset_right = 151.0
+offset_bottom = 157.0
+theme_override_font_sizes/font_size = 14
+text = "protection:"
+vertical_alignment = 1
+
+[node name="Label" type="Label" parent="Panel2/Label" unique_id=1509614643]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 37.0
+offset_right = 151.0
+offset_bottom = 52.0
+theme_override_font_sizes/font_size = 14
+text = "installation:"
+vertical_alignment = 1
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=528175045]
 material = SubResource("ShaderMaterial_wwsa2")
@@ -392,3 +496,5 @@ sprite_frames = SubResource("SpriteFrames_wwsa2")
 
 [connection signal="pressed" from="Panel/Button" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="Panel/Button2" to="." method="_on_button_2_pressed"]
+[connection signal="pressed" from="Panel/Button3" to="." method="_on_button_3_pressed"]
+[connection signal="value_changed" from="Panel/SpinBox" to="." method="_on_spin_box_value_changed"]

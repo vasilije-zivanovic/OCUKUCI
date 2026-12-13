@@ -34,12 +34,12 @@ var download_paused = false
 
 @export_category("Shop")
 var money := 0
-var adblocker_price := 50
-var scheduler_price := 70
-var ethernet_price := 70
-var ddr4_price := 40
-var cores_price := 40
-var ddr5_price := 500
+@export var adblocker_price := 50
+@export var scheduler_price := 70
+@export var ethernet_price := 70
+@export var ddr4_price := 40
+@export var cores_price := 40
+@export var ddr5_price := 500
 
 @export_category("Trash")
 var trash := 0
@@ -120,6 +120,7 @@ func clear_trash():
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	download_timer.wait_time = get_tree().get_meta("progress_tick",3)
 	download_timer.start()
 	passive_usage_timer.start()
 	$VirusTimer.start()
@@ -131,14 +132,14 @@ func _process(delta: float) -> void:
 	$Taskbar/Money.text = str(money)+"ϑ"
 	$Taskbar/Timer.text = format_time(game_time)
 	
-	if Input.is_action_pressed("exit"):
-		get_tree().change_scene_to_file("res://Scenes/menu.tscn")
-	
 	if progress >= 100 and !game_ended:
 		print("bimbimbambam") # bim bim bam bam
 		win_game()
 	if integrity <= 0 and !game_ended:
 		end_game()
+		
+	if Input.is_action_pressed("exit"):
+		get_tree().change_scene_to_file("res://Scenes/menu.tscn")
 
 func _on_download_timer_timeout() -> void:
 	if download_paused == false: 

@@ -20,20 +20,21 @@ stream = ExtResource("3_3tq0o")
 
 [node name="OptionButton" type="OptionButton" parent="." index="3" unique_id=771335305]
 layout_mode = 0
-offset_left = 16.0
-offset_top = 80.0
-offset_right = 176.0
+offset_left = 31.0
+offset_top = 78.0
+offset_right = 197.0
 offset_bottom = 100.0
 theme = ExtResource("2_strx4")
 
 [node name="WallpaperFlavor" type="Label" parent="." index="4" unique_id=675431648]
 layout_mode = 0
-offset_left = 16.0
+offset_left = 32.0
 offset_top = 56.0
-offset_right = 104.0
+offset_right = 197.0
 offset_bottom = 72.0
 theme = ExtResource("2_strx4")
 text = "wallpaper"
+horizontal_alignment = 1
 
 [node name="TrashFlavor" type="Label" parent="." index="5" unique_id=352928229]
 layout_mode = 0

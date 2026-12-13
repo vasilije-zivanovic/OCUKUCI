@@ -14,3 +14,11 @@ func _on_button_pressed() -> void:
 	
 func _on_button_2_pressed() -> void:
 	get_tree().quit()
+
+func _on_button_3_pressed() -> void:
+	$Panel2.visible = not $Panel2.visible
+	
+func _on_spin_box_value_changed(value: float) -> void:
+	var v = round((value * 100)/60)
+	$Panel/Label2.text = str(v).replace(".0","")+" min"
+	get_tree().set_meta("progress_tick",value)

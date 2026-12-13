@@ -31,6 +31,11 @@ script = ExtResource("1_iy2f8")
 tab_handler = NodePath("Taskbar/TabBar")
 download_timer = NodePath("DownloadTimer")
 passive_usage_timer = NodePath("PassiveUsageTimer")
+adblocker_price = 20
+scheduler_price = 60
+ethernet_price = 40
+ddr4_price = 20
+cores_price = 20
 
 [node name="Trash" type="AudioStreamPlayer" parent="." unique_id=421150537]
 stream = ExtResource("3_d5tub")
@@ -101,10 +106,13 @@ wait_time = 3.0
 
 [node name="Apps" type="GridContainer" parent="." unique_id=42082623]
 layout_mode = 0
-offset_left = 24.0
-offset_top = 24.0
-offset_right = 128.0
-offset_bottom = 320.0
+offset_left = 37.0
+offset_top = 26.0
+offset_right = 164.0
+offset_bottom = 384.0
+theme_override_constants/h_separation = 23
+theme_override_constants/v_separation = 50
+columns = 2
 
 [node name="Ctop" type="TextureButton" parent="Apps" unique_id=616470348 node_paths=PackedStringArray("tab_handler")]
 layout_mode = 2
@@ -114,6 +122,19 @@ tab_handler = NodePath("../../Taskbar/TabBar")
 app_name = "CTop"
 window_path = "res://Scenes/Windows/task_manager.tscn"
 
+[node name="Label" type="Label" parent="Apps/Ctop" unique_id=1203537330]
+layout_mode = 0
+offset_top = 55.0
+offset_right = 53.0
+offset_bottom = 70.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 1
+text = "CTop"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
 [node name="DLMan" type="TextureButton" parent="Apps" unique_id=418882467 node_paths=PackedStringArray("tab_handler")]
 layout_mode = 2
 texture_normal = ExtResource("7_iy2f8")
@@ -121,6 +142,19 @@ script = ExtResource("6_iy2f8")
 tab_handler = NodePath("../../Taskbar/TabBar")
 app_name = "Download Manager"
 window_path = "res://Scenes/Windows/download_manager.tscn"
+
+[node name="Label" type="Label" parent="Apps/DLMan" unique_id=1071369265]
+layout_mode = 0
+offset_top = 55.0
+offset_right = 53.0
+offset_bottom = 70.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 1
+text = "AppManager"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
 
 [node name="ElgoogChoom" type="TextureButton" parent="Apps" unique_id=2136903000 node_paths=PackedStringArray("tab_handler")]
 layout_mode = 2
@@ -130,6 +164,19 @@ tab_handler = NodePath("../../Taskbar/TabBar")
 app_name = "Elgoog Choom"
 window_path = "res://Scenes/Windows/browser.tscn"
 
+[node name="Label" type="Label" parent="Apps/ElgoogChoom" unique_id=250477124]
+layout_mode = 0
+offset_top = 55.0
+offset_right = 53.0
+offset_bottom = 70.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 1
+text = "AppManager"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
 [node name="Settings" type="TextureButton" parent="Apps" unique_id=1007153144 node_paths=PackedStringArray("tab_handler")]
 layout_mode = 2
 texture_normal = ExtResource("9_5jits")
@@ -137,6 +184,19 @@ script = ExtResource("6_iy2f8")
 tab_handler = NodePath("../../Taskbar/TabBar")
 app_name = "Settings"
 window_path = "res://Scenes/Windows/settings.tscn"
+
+[node name="Label" type="Label" parent="Apps/Settings" unique_id=214341470]
+layout_mode = 0
+offset_top = 55.0
+offset_right = 53.0
+offset_bottom = 70.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 1
+text = "AppManager"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
 
 [node name="NotPad" type="TextureButton" parent="Apps" unique_id=752393806 node_paths=PackedStringArray("tab_handler")]
 layout_mode = 2
@@ -146,6 +206,19 @@ tab_handler = NodePath("../../Taskbar/TabBar")
 app_name = "NotPad"
 window_path = "res://Scenes/Windows/notpad.tscn"
 
+[node name="Label" type="Label" parent="Apps/NotPad" unique_id=1397665201]
+layout_mode = 0
+offset_top = 55.0
+offset_right = 53.0
+offset_bottom = 70.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 1
+text = "AppManager"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
 [node name="RentaPC" type="TextureButton" parent="Apps" unique_id=2012113424 node_paths=PackedStringArray("tab_handler")]
 layout_mode = 2
 texture_normal = ExtResource("11_l68ia")
@@ -154,13 +227,39 @@ tab_handler = NodePath("../../Taskbar/TabBar")
 app_name = "RentaPC"
 window_path = "res://Scenes/Windows/rentapc.tscn"
 
+[node name="Label" type="Label" parent="Apps/RentaPC" unique_id=1134456777]
+layout_mode = 0
+offset_top = 55.0
+offset_right = 53.0
+offset_bottom = 70.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 1
+text = "AppManager"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
 [node name="BS" type="TextureButton" parent="Apps" unique_id=877423267 node_paths=PackedStringArray("tab_handler")]
 layout_mode = 2
 texture_normal = ExtResource("12_u8xud")
 script = ExtResource("6_iy2f8")
 tab_handler = NodePath("../../Taskbar/TabBar")
-app_name = "buyingselling"
+app_name = "buying selling"
 window_path = "res://Scenes/Windows/shop.tscn"
+
+[node name="Label" type="Label" parent="Apps/BS" unique_id=10488774]
+layout_mode = 0
+offset_top = 55.0
+offset_right = 53.0
+offset_bottom = 70.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 1
+text = "AppManager"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
 
 [node name="PassiveUsageTimer" type="Timer" parent="." unique_id=785401345]
 wait_time = 1.5
