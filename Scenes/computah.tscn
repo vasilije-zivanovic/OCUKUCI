@@ -13,6 +13,7 @@
 [ext_resource type="Texture2D" uid="uid://btwwimlhaev1p" path="res://Sprites/rentapc.png" id="11_l68ia"]
 [ext_resource type="Script" uid="uid://bdncc702lufgh" path="res://Scripts/Windows/activation_text.gd" id="11_pxgne"]
 [ext_resource type="Texture2D" uid="uid://dh5vi0i8bhk8n" path="res://Sprites/buyingselling.png" id="12_u8xud"]
+[ext_resource type="Texture2D" uid="uid://evfbb0en8fcd" path="res://Sprites/burek.png" id="14_cs5pc"]
 
 [node name="Computah" type="Control" unique_id=2000798530 node_paths=PackedStringArray("tab_handler", "download_timer", "passive_usage_timer")]
 layout_mode = 3
@@ -48,12 +49,13 @@ anchor_right = 0.5
 anchor_bottom = 0.5
 offset_left = -350.0
 offset_top = -16.0
-offset_right = 350.0
+offset_right = 364.0
 offset_bottom = 16.0
 grow_horizontal = 2
 grow_vertical = 2
 theme = ExtResource("2_rv12c")
 tab_alignment = 1
+close_with_middle_mouse = false
 tab_close_display_policy = 2
 drag_to_rearrange_enabled = true
 deselect_enabled = true
@@ -67,10 +69,19 @@ offset_left = 910.0
 offset_top = 10.0
 offset_right = 950.0
 offset_bottom = 33.0
+theme_override_colors/font_color = Color(0.53333336, 0, 0, 1)
 text = "0ϑ"
 
+[node name="Timer" type="Label" parent="Taskbar" unique_id=690040148]
+layout_mode = 0
+offset_left = 43.0
+offset_top = 13.0
+offset_right = 109.0
+offset_bottom = 36.0
+text = "0:00:00"
+
 [node name="DownloadTimer" type="Timer" parent="." unique_id=2005680220]
-wait_time = 5.0
+wait_time = 3.0
 
 [node name="Apps" type="GridContainer" parent="." unique_id=42082623]
 layout_mode = 0
@@ -92,7 +103,7 @@ layout_mode = 2
 texture_normal = ExtResource("7_iy2f8")
 script = ExtResource("6_iy2f8")
 tab_handler = NodePath("../../Taskbar/TabBar")
-app_name = "test 4"
+app_name = "Download Manager"
 window_path = "res://Scenes/Windows/download_manager.tscn"
 
 [node name="ElgoogChoom" type="TextureButton" parent="Apps" unique_id=2136903000 node_paths=PackedStringArray("tab_handler")]
@@ -155,6 +166,11 @@ game_manager = NodePath("..")
 
 [node name="VirusTimer" type="Timer" parent="." unique_id=271612403]
 wait_time = 10.0
+
+[node name="Burek" type="Sprite2D" parent="." unique_id=1756959114]
+position = Vector2(23, 517.00006)
+scale = Vector2(0.10336538, 0.1330129)
+texture = ExtResource("14_cs5pc")
 
 [connection signal="download_progress" from="." to="." method="_on_download_progress"]
 [connection signal="tab_changed" from="Taskbar/TabBar" to="Taskbar/TabBar" method="_on_tab_changed"]

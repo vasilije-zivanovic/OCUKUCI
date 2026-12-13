@@ -2,6 +2,7 @@
 
 [ext_resource type="Theme" uid="uid://dwt8h2w7x2gtk" path="res://Misc/computer.tres" id="1_8xw0j"]
 [ext_resource type="Script" uid="uid://rgmy8ga7p1by" path="res://Scripts/Windows/download_manager.gd" id="2_xq1ux"]
+[ext_resource type="Texture2D" uid="uid://dgf5bcdcsidre" path="res://Sprites/Konqithumbsup.png" id="3_xq1ux"]
 
 [node name="DownloadManager" type="Panel" unique_id=834333463 node_paths=PackedStringArray("progress_bar")]
 offset_left = 256.0
@@ -38,6 +39,11 @@ offset_left = 167.0
 offset_top = 64.0
 offset_right = 393.0
 offset_bottom = 87.0
+
+[node name="Konqithumbsup" type="Sprite2D" parent="ProgressBar" unique_id=582565256]
+position = Vector2(220.99998, 120.99999)
+scale = Vector2(0.053958368, 0.06044906)
+texture = ExtResource("3_xq1ux")
 
 [node name="Label" type="Label" parent="." unique_id=2090907641]
 layout_mode = 0

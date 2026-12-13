@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://cdycu4d7djrk6"]
+
+[ext_resource type="Script" uid="uid://cqwy8io7ye4di" path="res://Scripts/leech.gd" id="1_810vf"]
+[ext_resource type="Texture2D" uid="uid://spa184a2ciuw" path="res://Sprites/unknown.png" id="1_tn7re"]
+
+[node name="Leech" type="TextureButton" unique_id=1393767396]
+offset_left = -6.0
+offset_top = -8.0
+offset_right = 306.0
+offset_bottom = 304.0
+scale = Vector2(0.17, 0.17)
+texture_normal = ExtResource("1_tn7re")
+stretch_mode = 0
+script = ExtResource("1_810vf")

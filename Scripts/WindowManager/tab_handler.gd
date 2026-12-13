@@ -27,6 +27,7 @@ func new_tab(n: String, icon: Texture2D, sc):
 	window.tab_handler = self 
 	window.game_manager = game_manager
 	window.visible = false
+	window.z_index = 1
 	
 	windows.append(window)
 	dir.add_child.call_deferred(window)
