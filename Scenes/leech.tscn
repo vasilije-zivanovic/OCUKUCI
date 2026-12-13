@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cqwy8io7ye4di" path="res://Scripts/leech.gd" id="1_810vf"]
 [ext_resource type="Texture2D" uid="uid://spa184a2ciuw" path="res://Sprites/unknown.png" id="1_tn7re"]
+[ext_resource type="AudioStream" uid="uid://dxduxiyst3qq7" path="res://Audio/error.wav" id="3_afvxm"]
 
 [node name="Leech" type="TextureButton" unique_id=1393767396]
 offset_left = -6.0
@@ -12,3 +13,6 @@ scale = Vector2(0.17, 0.17)
 texture_normal = ExtResource("1_tn7re")
 stretch_mode = 0
 script = ExtResource("1_810vf")
+
+[node name="Error" type="AudioStreamPlayer" parent="." unique_id=631475115]
+stream = ExtResource("3_afvxm")

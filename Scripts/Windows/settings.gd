@@ -22,6 +22,7 @@ func _on_option_button_item_selected(index: int) -> void:
 
 func _on_trash_empty_pressed() -> void:
 	game_manager.clear_trash()
+	$Success.play()
 	$TrashEmpty.disabled = true
 	$TrashTimer.start()
 

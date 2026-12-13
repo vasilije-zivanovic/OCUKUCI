@@ -3,6 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://dueys7n1vqagb" path="res://Scenes/Windows/testwindow.tscn" id="1_jy4oe"]
 [ext_resource type="Script" uid="uid://cwx81rdynxgmv" path="res://Scripts/Windows/task_manager.gd" id="2_dsvrn"]
 [ext_resource type="Theme" uid="uid://dwt8h2w7x2gtk" path="res://Misc/computer.tres" id="2_hgxtn"]
+[ext_resource type="AudioStream" uid="uid://431yuxeyoibp" path="res://Audio/success.wav" id="3_u0fye"]
 [ext_resource type="Texture2D" uid="uid://0suufappw8ln" path="res://Sprites/ctop.png" id="4_dsvrn"]
 
 [node name="CTop" unique_id=834333463 node_paths=PackedStringArray("cpu_bar", "ram_bar", "disk_bar", "temp_bar", "integrity_bar") instance=ExtResource("1_jy4oe")]
@@ -15,7 +16,10 @@ temp_bar = NodePath("FAN")
 integrity_bar = NodePath("INTEGRITY")
 infection_name = "notpad"
 
-[node name="Title" parent="." index="0" unique_id=742608365]
+[node name="Success" type="AudioStreamPlayer" parent="." index="0" unique_id=843059555]
+stream = ExtResource("3_u0fye")
+
+[node name="Title" parent="." index="1" unique_id=742608365]
 offset_left = 24.0
 offset_right = 112.0
 text = "CTop"
@@ -29,7 +33,7 @@ theme = ExtResource("2_hgxtn")
 theme_override_font_sizes/font_size = 5
 text = "Not written in C"
 
-[node name="CPU" type="ProgressBar" parent="." index="2" unique_id=2063170423]
+[node name="CPU" type="ProgressBar" parent="." index="3" unique_id=2063170423]
 layout_mode = 0
 offset_left = 56.0
 offset_top = 40.0
@@ -47,7 +51,7 @@ text = "CPU"
 horizontal_alignment = 2
 vertical_alignment = 1
 
-[node name="RAM" type="ProgressBar" parent="." index="3" unique_id=296135653]
+[node name="RAM" type="ProgressBar" parent="." index="4" unique_id=296135653]
 layout_mode = 0
 offset_left = 56.0
 offset_top = 80.0
@@ -65,7 +69,7 @@ text = "RAM"
 horizontal_alignment = 2
 vertical_alignment = 1
 
-[node name="DISK" type="ProgressBar" parent="." index="4" unique_id=1712413858]
+[node name="DISK" type="ProgressBar" parent="." index="5" unique_id=1712413858]
 layout_mode = 0
 offset_left = 280.0
 offset_top = 80.0
@@ -82,7 +86,7 @@ text = "DISK"
 horizontal_alignment = 2
 vertical_alignment = 1
 
-[node name="FAN" type="ProgressBar" parent="." index="5" unique_id=330471198]
+[node name="FAN" type="ProgressBar" parent="." index="6" unique_id=330471198]
 layout_mode = 0
 offset_left = 280.0
 offset_top = 40.0
@@ -99,12 +103,12 @@ text = "FAN"
 horizontal_alignment = 2
 vertical_alignment = 1
 
-[node name="Logo" type="Sprite2D" parent="." index="6" unique_id=1332541413]
+[node name="Logo" type="Sprite2D" parent="." index="7" unique_id=1332541413]
 position = Vector2(14.296878, 16)
 scale = Vector2(0.29627413, 0.30310997)
 texture = ExtResource("4_dsvrn")
 
-[node name="INTEGRITY" type="ProgressBar" parent="." index="7" unique_id=2057309546]
+[node name="INTEGRITY" type="ProgressBar" parent="." index="8" unique_id=2057309546]
 layout_mode = 0
 offset_left = 110.0
 offset_top = 121.0
@@ -121,7 +125,7 @@ text = "INTEGRITY"
 horizontal_alignment = 2
 vertical_alignment = 1
 
-[node name="Button" type="Button" parent="." index="8" unique_id=1373743187]
+[node name="Button" type="Button" parent="." index="9" unique_id=1373743187]
 layout_mode = 0
 offset_left = 301.0
 offset_top = 120.0
@@ -129,7 +133,7 @@ offset_right = 415.0
 offset_bottom = 143.0
 text = "clear cache"
 
-[node name="Timer" type="Timer" parent="." index="9" unique_id=705895655]
+[node name="Timer" type="Timer" parent="." index="10" unique_id=705895655]
 wait_time = 5.0
 one_shot = true
 

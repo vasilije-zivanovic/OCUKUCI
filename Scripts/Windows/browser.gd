@@ -29,5 +29,6 @@ func _on_button_pressed() -> void:
 	if $TabContainer/Bank/LineEdit.text == str(game_manager.money):
 		$TabContainer.set_tab_hidden(4,true)
 		game_manager.cure_virus(infection_name)
+		$Success.play()
 	else:
-		pass # play sound
+		$Error.play()

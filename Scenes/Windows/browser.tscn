@@ -4,6 +4,8 @@
 [ext_resource type="Texture2D" uid="uid://vsqbq4lopdmr" path="res://Sprites/elgoog.png" id="2_3faki"]
 [ext_resource type="Script" uid="uid://dnnxqofs5ppc0" path="res://Scripts/Windows/browser.gd" id="2_y7wjh"]
 [ext_resource type="Theme" uid="uid://dwt8h2w7x2gtk" path="res://Misc/computer.tres" id="3_q3bu8"]
+[ext_resource type="AudioStream" uid="uid://dxduxiyst3qq7" path="res://Audio/error.wav" id="3_w45b0"]
+[ext_resource type="AudioStream" uid="uid://431yuxeyoibp" path="res://Audio/success.wav" id="4_xtapl"]
 [ext_resource type="Texture2D" uid="uid://cu7hnvpd44t16" path="res://Sprites/choom.jpg" id="5_fxiwi"]
 [ext_resource type="Texture2D" uid="uid://dq5hbed5h1na1" path="res://Sprites/teto.webp" id="6_1oqcn"]
 
@@ -11,17 +13,23 @@
 script = ExtResource("2_y7wjh")
 infection_name = "browser"
 
-[node name="Title" parent="." index="0" unique_id=742608365]
+[node name="Error" type="AudioStreamPlayer" parent="." index="0" unique_id=349713826]
+stream = ExtResource("3_w45b0")
+
+[node name="Success" type="AudioStreamPlayer" parent="." index="1" unique_id=1442572769]
+stream = ExtResource("4_xtapl")
+
+[node name="Title" parent="." index="2" unique_id=742608365]
 offset_left = 32.0
 offset_right = 145.0
 text = "elgoog choom"
 
-[node name="Logo" type="Sprite2D" parent="." index="2" unique_id=1257921685]
+[node name="Logo" type="Sprite2D" parent="." index="4" unique_id=1257921685]
 position = Vector2(16, 16)
 scale = Vector2(0.30198318, 0.30540118)
 texture = ExtResource("2_3faki")
 
-[node name="TabContainer" type="TabContainer" parent="." index="3" unique_id=1706025706]
+[node name="TabContainer" type="TabContainer" parent="." index="5" unique_id=1706025706]
 layout_mode = 0
 offset_left = 8.0
 offset_top = 32.0

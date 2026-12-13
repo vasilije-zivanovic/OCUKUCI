@@ -40,6 +40,7 @@ func _on_high_risk_pressed() -> void:
 func _on_timer_timeout() -> void:
 	game_manager.download_paused = false
 	game_manager.money+=promise
+	$Success.play()
 	
 	$Cooldown.start()
 

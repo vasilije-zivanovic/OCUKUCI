@@ -3,24 +3,28 @@
 [ext_resource type="PackedScene" uid="uid://dueys7n1vqagb" path="res://Scenes/Windows/testwindow.tscn" id="1_q67ox"]
 [ext_resource type="Texture2D" uid="uid://btwwimlhaev1p" path="res://Sprites/rentapc.png" id="2_khlb8"]
 [ext_resource type="Script" uid="uid://ch213jfpuxt7c" path="res://Scripts/Windows/money_maker.gd" id="2_p4p13"]
+[ext_resource type="AudioStream" uid="uid://431yuxeyoibp" path="res://Audio/success.wav" id="3_bffcd"]
 [ext_resource type="Theme" uid="uid://dwt8h2w7x2gtk" path="res://Misc/computer.tres" id="3_p4p13"]
 
 [node name="Panel" unique_id=834333463 instance=ExtResource("1_q67ox")]
 script = ExtResource("2_p4p13")
 
-[node name="Title" parent="." index="0" unique_id=742608365]
+[node name="Success" type="AudioStreamPlayer" parent="." index="0" unique_id=400722780]
+stream = ExtResource("3_bffcd")
+
+[node name="Title" parent="." index="1" unique_id=742608365]
 offset_left = 25.0
 offset_top = 7.0
 offset_right = 113.0
 offset_bottom = 23.0
 text = "rent a pc"
 
-[node name="Logo" type="Sprite2D" parent="." index="2" unique_id=1476507291]
+[node name="Logo" type="Sprite2D" parent="." index="3" unique_id=1476507291]
 position = Vector2(14.296878, 16)
 scale = Vector2(0.29627413, 0.30310997)
 texture = ExtResource("2_khlb8")
 
-[node name="Title2" type="Label" parent="." index="3" unique_id=506264300]
+[node name="Title2" type="Label" parent="." index="4" unique_id=506264300]
 layout_mode = 0
 offset_left = 10.0
 offset_top = 34.0
@@ -53,7 +57,7 @@ theme_override_font_sizes/font_size = 11
 text = "network usage may halt ongoing downloads"
 autowrap_mode = 2
 
-[node name="NoRisk" type="Button" parent="." index="4" unique_id=471389619]
+[node name="NoRisk" type="Button" parent="." index="5" unique_id=471389619]
 layout_mode = 0
 offset_left = 31.0
 offset_top = 201.0
@@ -84,7 +88,7 @@ text = "10ϑ"
 horizontal_alignment = 1
 autowrap_mode = 2
 
-[node name="MediumRisk" type="Button" parent="." index="5" unique_id=477359973]
+[node name="MediumRisk" type="Button" parent="." index="6" unique_id=477359973]
 layout_mode = 0
 offset_left = 161.0
 offset_top = 201.0
@@ -115,7 +119,7 @@ text = "25ϑ"
 horizontal_alignment = 1
 autowrap_mode = 2
 
-[node name="HighRisk" type="Button" parent="." index="6" unique_id=1043273531]
+[node name="HighRisk" type="Button" parent="." index="7" unique_id=1043273531]
 layout_mode = 0
 offset_left = 291.0
 offset_top = 201.0
@@ -146,7 +150,7 @@ text = "60ϑ"
 horizontal_alignment = 1
 autowrap_mode = 2
 
-[node name="Countdown" type="Label" parent="." index="7" unique_id=1523310079]
+[node name="Countdown" type="Label" parent="." index="8" unique_id=1523310079]
 layout_mode = 0
 offset_left = 12.0
 offset_top = 113.0
@@ -159,10 +163,10 @@ horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2
 
-[node name="Timer" type="Timer" parent="." index="8" unique_id=860416004]
+[node name="Timer" type="Timer" parent="." index="9" unique_id=860416004]
 one_shot = true
 
-[node name="Cooldown" type="Timer" parent="." index="9" unique_id=576857119]
+[node name="Cooldown" type="Timer" parent="." index="10" unique_id=576857119]
 wait_time = 10.0
 one_shot = true
 

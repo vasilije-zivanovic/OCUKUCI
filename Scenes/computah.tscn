@@ -4,6 +4,9 @@
 [ext_resource type="Texture2D" uid="uid://bi0ukwwqn127q" path="res://Sprites/wallpapers/grass.jpg" id="2_5jits"]
 [ext_resource type="Theme" uid="uid://dwt8h2w7x2gtk" path="res://Misc/computer.tres" id="2_rv12c"]
 [ext_resource type="Script" uid="uid://qrtdjm8kpl43" path="res://Scripts/WindowManager/tab_handler.gd" id="3_cth8c"]
+[ext_resource type="AudioStream" uid="uid://byatgmf34h55g" path="res://Audio/trash.wav" id="3_d5tub"]
+[ext_resource type="AudioStream" uid="uid://dq261t5sj56c2" path="res://Audio/game_music.wav" id="3_phvag"]
+[ext_resource type="AudioStream" uid="uid://bpnvv8dui565k" path="res://Audio/startup.mp3" id="3_v3yik"]
 [ext_resource type="Texture2D" uid="uid://0suufappw8ln" path="res://Sprites/ctop.png" id="5_iy2f8"]
 [ext_resource type="Script" uid="uid://cbtvst1t8c2vg" path="res://Scripts/WindowManager/app.gd" id="6_iy2f8"]
 [ext_resource type="Texture2D" uid="uid://grteokh53rna" path="res://Sprites/icon.svg" id="7_iy2f8"]
@@ -14,6 +17,7 @@
 [ext_resource type="Script" uid="uid://bdncc702lufgh" path="res://Scripts/Windows/activation_text.gd" id="11_pxgne"]
 [ext_resource type="Texture2D" uid="uid://dh5vi0i8bhk8n" path="res://Sprites/buyingselling.png" id="12_u8xud"]
 [ext_resource type="Texture2D" uid="uid://evfbb0en8fcd" path="res://Sprites/burek.png" id="14_cs5pc"]
+[ext_resource type="AudioStream" uid="uid://431yuxeyoibp" path="res://Audio/success.wav" id="16_6knt1"]
 
 [node name="Computah" type="Control" unique_id=2000798530 node_paths=PackedStringArray("tab_handler", "download_timer", "passive_usage_timer")]
 layout_mode = 3
@@ -27,6 +31,18 @@ script = ExtResource("1_iy2f8")
 tab_handler = NodePath("Taskbar/TabBar")
 download_timer = NodePath("DownloadTimer")
 passive_usage_timer = NodePath("PassiveUsageTimer")
+
+[node name="Trash" type="AudioStreamPlayer" parent="." unique_id=421150537]
+stream = ExtResource("3_d5tub")
+
+[node name="GameMusic" type="AudioStreamPlayer" parent="." unique_id=1178545113]
+stream = ExtResource("3_phvag")
+autoplay = true
+
+[node name="Startup" type="AudioStreamPlayer" parent="." unique_id=1775595555]
+stream = ExtResource("3_v3yik")
+volume_db = -10.035
+autoplay = true
 
 [node name="Wallpaper" type="Sprite2D" parent="." unique_id=280772685]
 position = Vector2(480, 269.99997)
@@ -163,6 +179,9 @@ theme_override_colors/font_color = Color(1, 1, 1, 0.6431373)
 text = "activate burekOS"
 script = ExtResource("11_pxgne")
 game_manager = NodePath("..")
+
+[node name="Success" type="AudioStreamPlayer" parent="Activation" unique_id=1334667645]
+stream = ExtResource("16_6knt1")
 
 [node name="VirusTimer" type="Timer" parent="." unique_id=271612403]
 wait_time = 10.0

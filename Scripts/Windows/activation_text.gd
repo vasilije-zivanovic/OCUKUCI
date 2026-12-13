@@ -13,4 +13,5 @@ func _ready() -> void:
 
 func _on_pressed() -> void:
 	game_manager.cure_virus(infection_name)
+	$Success.play()
 	visible = false

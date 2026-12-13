@@ -3,6 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://dueys7n1vqagb" path="res://Scenes/Windows/testwindow.tscn" id="1_p12eb"]
 [ext_resource type="Script" uid="uid://1hep4un16gyn" path="res://Scripts/Windows/settings.gd" id="2_i2aop"]
 [ext_resource type="Theme" uid="uid://dwt8h2w7x2gtk" path="res://Misc/computer.tres" id="2_strx4"]
+[ext_resource type="AudioStream" uid="uid://431yuxeyoibp" path="res://Audio/success.wav" id="3_3tq0o"]
 
 [node name="Panel" unique_id=834333463 instance=ExtResource("1_p12eb")]
 script = ExtResource("2_i2aop")
@@ -14,7 +15,10 @@ wallpapers = {
 "metropolitan": "res://Sprites/wallpapers/metropolitan.png"
 }
 
-[node name="OptionButton" type="OptionButton" parent="." index="2" unique_id=771335305]
+[node name="Success" type="AudioStreamPlayer" parent="." index="0" unique_id=1987662542]
+stream = ExtResource("3_3tq0o")
+
+[node name="OptionButton" type="OptionButton" parent="." index="3" unique_id=771335305]
 layout_mode = 0
 offset_left = 16.0
 offset_top = 80.0
@@ -22,7 +26,7 @@ offset_right = 176.0
 offset_bottom = 100.0
 theme = ExtResource("2_strx4")
 
-[node name="WallpaperFlavor" type="Label" parent="." index="3" unique_id=675431648]
+[node name="WallpaperFlavor" type="Label" parent="." index="4" unique_id=675431648]
 layout_mode = 0
 offset_left = 16.0
 offset_top = 56.0
@@ -31,7 +35,7 @@ offset_bottom = 72.0
 theme = ExtResource("2_strx4")
 text = "wallpaper"
 
-[node name="TrashFlavor" type="Label" parent="." index="4" unique_id=352928229]
+[node name="TrashFlavor" type="Label" parent="." index="5" unique_id=352928229]
 layout_mode = 0
 offset_left = 292.0
 offset_top = 55.0
@@ -40,7 +44,7 @@ offset_bottom = 71.0
 theme = ExtResource("2_strx4")
 text = "trash"
 
-[node name="Title3" type="Label" parent="." index="5" unique_id=949410538]
+[node name="Title3" type="Label" parent="." index="6" unique_id=949410538]
 layout_mode = 0
 offset_left = 16.0
 offset_top = 200.0
@@ -49,7 +53,7 @@ offset_bottom = 216.0
 theme = ExtResource("2_strx4")
 text = "burekOS Meso 39"
 
-[node name="Title4" type="Label" parent="." index="6" unique_id=1439580277]
+[node name="Title4" type="Label" parent="." index="7" unique_id=1439580277]
 layout_mode = 0
 offset_left = 16.0
 offset_top = 216.0
@@ -59,7 +63,7 @@ theme = ExtResource("2_strx4")
 theme_override_font_sizes/font_size = 8
 text = "no rights reserved"
 
-[node name="TrashBar" type="ProgressBar" parent="." index="7" unique_id=107438132]
+[node name="TrashBar" type="ProgressBar" parent="." index="8" unique_id=107438132]
 layout_mode = 0
 offset_left = 223.0
 offset_top = 78.0
@@ -68,7 +72,7 @@ offset_bottom = 101.0
 max_value = 6.0
 step = 1.0
 
-[node name="TrashEmpty" type="Button" parent="." index="8" unique_id=1260551777]
+[node name="TrashEmpty" type="Button" parent="." index="9" unique_id=1260551777]
 layout_mode = 0
 offset_left = 282.0
 offset_top = 109.0
@@ -76,7 +80,7 @@ offset_right = 352.0
 offset_bottom = 132.0
 text = "empty"
 
-[node name="TrashTimer" type="Timer" parent="." index="9" unique_id=303029341]
+[node name="TrashTimer" type="Timer" parent="." index="10" unique_id=303029341]
 wait_time = 4.0
 one_shot = true
 

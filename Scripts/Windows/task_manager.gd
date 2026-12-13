@@ -20,6 +20,7 @@ func _ready() -> void:
 
 func _on_button_pressed() -> void:
 	game_manager.cure_virus(infection_name)
+	$Success.play()
 	$Button.disabled = true
 	$Timer.start()
 

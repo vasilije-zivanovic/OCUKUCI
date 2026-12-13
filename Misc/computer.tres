@@ -1,5 +1,6 @@
 [gd_resource type="Theme" format=3 uid="uid://dwt8h2w7x2gtk"]
 
+[ext_resource type="AudioStream" uid="uid://cp3o1dcpmeyo3" path="res://Audio/mouse click.wav" id="1_6ysdw"]
 [ext_resource type="FontFile" uid="uid://ycnrcug0m5se" path="res://Misc/VCR_OSD_MONO_1.001.ttf" id="1_pyo8r"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_758dx"]
@@ -23,7 +24,9 @@ bg_color = Color(0.74609375, 1, 0.4921875, 1)
 
 [resource]
 default_font = ExtResource("1_pyo8r")
+BaseButton/sounds/pressed_sound = ExtResource("1_6ysdw")
 Button/colors/font_color = Color(1, 1, 1, 1)
+Button/sounds/pressed_sound = ExtResource("1_6ysdw")
 Label/colors/font_color = Color(0, 0, 0, 1)
 Panel/styles/panel = SubResource("StyleBoxFlat_758dx")
 ProgressBar/colors/font_color = Color(0, 0, 0, 1)
@@ -34,3 +37,4 @@ ProgressBar/styles/background = SubResource("StyleBoxFlat_8xw0j")
 ProgressBar/styles/fill = SubResource("StyleBoxFlat_6ysdw")
 TabBar/constants/icon_max_width = 20
 TabBar/constants/tab_separation = 10
+TabBar/sounds/pressed_sound = ExtResource("1_6ysdw")

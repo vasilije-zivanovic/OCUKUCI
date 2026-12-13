@@ -131,6 +131,9 @@ func _process(delta: float) -> void:
 	$Taskbar/Money.text = str(money)+"ϑ"
 	$Taskbar/Timer.text = format_time(game_time)
 	
+	if Input.is_action_pressed("exit"):
+		get_tree().change_scene_to_file("res://Scenes/menu.tscn")
+	
 	if progress >= 100 and !game_ended:
 		print("bimbimbambam") # bim bim bam bam
 		win_game()

@@ -1,0 +1,394 @@
+[gd_scene format=3 uid="uid://mcdyckvfo32b"]
+
+[ext_resource type="Theme" uid="uid://dwt8h2w7x2gtk" path="res://Misc/computer.tres" id="1_1rerr"]
+[ext_resource type="Texture2D" uid="uid://b6yifisbxdnfq" path="res://Sprites/burek_bg.jpg" id="2_cayip"]
+[ext_resource type="Script" uid="uid://c0jrksj1uiwda" path="res://Scripts/menu_handler.gd" id="2_wwsa2"]
+[ext_resource type="FontFile" uid="uid://byvoyqckm2xiu" path="res://Misc/ARCADE_N.TTF" id="3_158mb"]
+[ext_resource type="AudioStream" uid="uid://dlm36vq6v0m1i" path="res://Audio/lobby.wav" id="3_wbdvm"]
+[ext_resource type="Texture2D" uid="uid://bh3u68u7fv10d" path="res://Sprites/intro2.png" id="5_jsrd8"]
+[ext_resource type="Shader" uid="uid://ceb575hh1ww7" path="res://Misc/transition.gdshader" id="5_wbdvm"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_wwsa2"]
+shader = ExtResource("5_wbdvm")
+shader_parameter/use_sprite_alpha = true
+shader_parameter/use_transition_texture = false
+shader_parameter/transition_type = 0
+shader_parameter/position = Vector2(0, 0)
+shader_parameter/invert = false
+shader_parameter/grid_size = Vector2(1, 1)
+shader_parameter/rotation_angle = 0.0
+shader_parameter/stagger = Vector2(0, 0)
+shader_parameter/stagger_frequency = Vector2i(2, 2)
+shader_parameter/flip_frequency = Vector2i(1, 1)
+shader_parameter/basic_feather = 0.0
+shader_parameter/use_mask_size = false
+shader_parameter/mask_size = Vector2(100, 100)
+shader_parameter/edges = 6
+shader_parameter/shape_feather = 0.1
+shader_parameter/sectors = 1
+shader_parameter/clock_feather = 0.0
+shader_parameter/progress = 0.0
+shader_parameter/progress_bias = Vector2(0, 0)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wbdvm"]
+atlas = ExtResource("5_jsrd8")
+region = Rect2(0, 0, 800, 600)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q3rjx"]
+atlas = ExtResource("5_jsrd8")
+region = Rect2(800, 0, 800, 600)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6swd7"]
+atlas = ExtResource("5_jsrd8")
+region = Rect2(1600, 0, 800, 600)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7qvly"]
+atlas = ExtResource("5_jsrd8")
+region = Rect2(2400, 0, 800, 600)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rfqti"]
+atlas = ExtResource("5_jsrd8")
+region = Rect2(3200, 0, 800, 600)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g8i7c"]
+atlas = ExtResource("5_jsrd8")
+region = Rect2(0, 600, 800, 600)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_23t3j"]
+atlas = ExtResource("5_jsrd8")
+region = Rect2(800, 600, 800, 600)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8ph6h"]
+atlas = ExtResource("5_jsrd8")
+region = Rect2(1600, 600, 800, 600)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5ti5v"]
+atlas = ExtResource("5_jsrd8")
+region = Rect2(2400, 600, 800, 600)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1by5w"]
+atlas = ExtResource("5_jsrd8")
+region = Rect2(3200, 600, 800, 600)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kmwmt"]
+atlas = ExtResource("5_jsrd8")
+region = Rect2(0, 1200, 800, 600)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rc6uw"]
+atlas = ExtResource("5_jsrd8")
+region = Rect2(800, 1200, 800, 600)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dldpb"]
+atlas = ExtResource("5_jsrd8")
+region = Rect2(1600, 1200, 800, 600)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d77ms"]
+atlas = ExtResource("5_jsrd8")
+region = Rect2(2400, 1200, 800, 600)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3p34a"]
+atlas = ExtResource("5_jsrd8")
+region = Rect2(3200, 1200, 800, 600)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_owyel"]
+atlas = ExtResource("5_jsrd8")
+region = Rect2(0, 1800, 800, 600)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h63v2"]
+atlas = ExtResource("5_jsrd8")
+region = Rect2(800, 1800, 800, 600)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l6llh"]
+atlas = ExtResource("5_jsrd8")
+region = Rect2(1600, 1800, 800, 600)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ocger"]
+atlas = ExtResource("5_jsrd8")
+region = Rect2(2400, 1800, 800, 600)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i37ye"]
+atlas = ExtResource("5_jsrd8")
+region = Rect2(3200, 1800, 800, 600)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jbv25"]
+atlas = ExtResource("5_jsrd8")
+region = Rect2(0, 2400, 800, 600)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nakb8"]
+atlas = ExtResource("5_jsrd8")
+region = Rect2(800, 2400, 800, 600)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pde1v"]
+atlas = ExtResource("5_jsrd8")
+region = Rect2(1600, 2400, 800, 600)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_747ic"]
+atlas = ExtResource("5_jsrd8")
+region = Rect2(2400, 2400, 800, 600)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x0760"]
+atlas = ExtResource("5_jsrd8")
+region = Rect2(3200, 2400, 800, 600)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lvy56"]
+atlas = ExtResource("5_jsrd8")
+region = Rect2(0, 3000, 800, 600)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_48g0d"]
+atlas = ExtResource("5_jsrd8")
+region = Rect2(800, 3000, 800, 600)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ygxe1"]
+atlas = ExtResource("5_jsrd8")
+region = Rect2(1600, 3000, 800, 600)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0idt7"]
+atlas = ExtResource("5_jsrd8")
+region = Rect2(2400, 3000, 800, 600)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ki2a1"]
+atlas = ExtResource("5_jsrd8")
+region = Rect2(3200, 3000, 800, 600)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_wwsa2"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wbdvm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q3rjx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6swd7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7qvly")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rfqti")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g8i7c")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_23t3j")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8ph6h")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5ti5v")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1by5w")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kmwmt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rc6uw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dldpb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d77ms")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3p34a")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_owyel")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h63v2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_l6llh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ocger")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i37ye")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jbv25")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nakb8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pde1v")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_747ic")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x0760")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lvy56")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_48g0d")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ygxe1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0idt7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ki2a1")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 15.0
+}]
+
+[node name="Menu" type="Control" unique_id=1135889352]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_1rerr")
+script = ExtResource("2_wwsa2")
+
+[node name="Lobby" type="AudioStreamPlayer" parent="." unique_id=1622064660]
+stream = ExtResource("3_wbdvm")
+
+[node name="Panel" type="Panel" parent="." unique_id=1878600780]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -251.0
+offset_top = -181.0
+offset_right = 251.0
+offset_bottom = 181.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="Panel" unique_id=487118666]
+layout_mode = 0
+offset_left = 7.0
+offset_top = 5.0
+offset_right = 496.0
+offset_bottom = 20.0
+text = "burekOS installation and recovery assistant"
+horizontal_alignment = 1
+
+[node name="ColorRect" type="ColorRect" parent="Panel" unique_id=19119491]
+layout_mode = 0
+offset_left = 3.0
+offset_top = 23.0
+offset_right = 499.0
+offset_bottom = 25.0
+color = Color(0.5372549, 0.5372549, 0.5372549, 1)
+
+[node name="TextureRect" type="TextureRect" parent="Panel" unique_id=2033934746]
+modulate = Color(1, 1, 1, 0.47843137)
+layout_mode = 0
+offset_left = 3.0
+offset_top = 25.0
+offset_right = 341.0
+offset_bottom = 359.0
+texture = ExtResource("2_cayip")
+expand_mode = 1
+
+[node name="ColorRect2" type="ColorRect" parent="Panel" unique_id=1644597604]
+layout_mode = 0
+offset_left = 195.0
+offset_top = 23.0
+offset_right = 197.0
+offset_bottom = 359.0
+color = Color(0.5372549, 0.5372549, 0.5372549, 1)
+
+[node name="ColorRect3" type="ColorRect" parent="Panel" unique_id=1992109851]
+layout_mode = 0
+offset_left = 197.0
+offset_top = 25.0
+offset_right = 499.0
+offset_bottom = 359.0
+color = Color(0.8392157, 0.8392157, 0.8392157, 1)
+
+[node name="Title2" type="RichTextLabel" parent="Panel" unique_id=623083801]
+layout_mode = 0
+offset_left = 199.0
+offset_top = 78.0
+offset_right = 495.0
+offset_bottom = 100.0
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/normal_font_size = 12
+text = "the installation and recovery assistant will now install"
+autowrap_mode = 2
+horizontal_alignment = 1
+
+[node name="Title4" type="RichTextLabel" parent="Panel" unique_id=668337185]
+layout_mode = 0
+offset_left = 199.0
+offset_top = 290.0
+offset_right = 495.0
+offset_bottom = 353.0
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/normal_font_size = 9
+text = "by installing this software you acknowledge that all currently connected storage media may be wiped and reformatted. burekOS is not liable for any data loss caused by this procedure.
+burekOS waives liability for any severe damages caused to the system during and after installation. burekOS does not guarantee a secure or reliable system"
+autowrap_mode = 2
+horizontal_alignment = 1
+vertical_alignment = 2
+
+[node name="Title" type="RichTextLabel" parent="Panel" unique_id=2069322136]
+layout_mode = 0
+offset_left = 199.0
+offset_top = 28.0
+offset_right = 495.0
+offset_bottom = 85.0
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+text = "welcome to the burekOS Meso 39 (amd64) installation and recovery assistant"
+autowrap_mode = 2
+horizontal_alignment = 1
+
+[node name="Title3" type="RichTextLabel" parent="Panel" unique_id=1741547231]
+layout_mode = 0
+offset_left = 198.0
+offset_top = 125.0
+offset_right = 497.0
+offset_bottom = 162.0
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+theme_override_fonts/normal_font = ExtResource("3_158mb")
+theme_override_font_sizes/normal_font_size = 21
+text = "LAST MEGABYTE"
+autowrap_mode = 2
+horizontal_alignment = 1
+
+[node name="Button" type="Button" parent="Panel" unique_id=1516928953]
+layout_mode = 0
+offset_left = 285.0
+offset_top = 166.0
+offset_right = 399.0
+offset_bottom = 191.0
+text = "play"
+
+[node name="Button2" type="Button" parent="Panel" unique_id=676166654]
+layout_mode = 0
+offset_left = 286.0
+offset_top = 203.0
+offset_right = 400.0
+offset_bottom = 228.0
+text = "quit"
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=528175045]
+material = SubResource("ShaderMaterial_wwsa2")
+position = Vector2(480.00003, 270)
+scale = Vector2(1.2000002, 0.9)
+sprite_frames = SubResource("SpriteFrames_wwsa2")
+
+[connection signal="pressed" from="Panel/Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Panel/Button2" to="." method="_on_button_2_pressed"]

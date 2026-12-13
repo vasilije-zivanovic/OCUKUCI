@@ -14,4 +14,7 @@ func _ready() -> void:
 
 func _pressed() -> void:
 	if game_manager.add_trash():
+		game_manager.get_node("Trash").play()
 		queue_free()
+	else:
+		$Error.play()

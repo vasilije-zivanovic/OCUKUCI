@@ -25,6 +25,8 @@ func make_popup():
 		tab.popup_accepted.connect(popup_accepted)
 
 func make_leeches():
+	if (game_manager.leeches > 6): return
+	
 	var k = load(leech)
 	for i in range(randi_range(1,max_leech)):
 		var instance = k.instantiate()
