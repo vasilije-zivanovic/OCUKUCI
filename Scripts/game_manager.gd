@@ -11,6 +11,11 @@ var progress = 0
 
 @export var status = {"cpu": 0, "ram": 0, "disk": 0, "temp": 0}
 var last_passive = {"cpu": 0, "ram": 0, "disk": 0, "temp": 0}
+var max_passive = 25
+
+var default_damage_max = 70
+var cpu_damage_diff = 0
+var ram_damage_diff = 0
 
 var viruses = []
 var infected = []
@@ -23,17 +28,37 @@ var infected = []
 
 @export_category("Download")
 @export var download_usage = 40
-@export var progress_gain = 5
+@export var progress_gain = 1
+@export var default_gain = 1
+var download_paused = false
+
+
+@export_category("Shop")
+var money = 0
+var adblocker_price = 50
+var scheduler_price = 70
+var ethernet_price = 70
+var ddr4_price = 40
+var cores_price = 40
+var ddr5_price = 500
 
 var game_ended = false
 @export var end_screen = "res://Scenes/end_screen.tscn"
+@export var win_screen = "res://Scenes/win_screen.tscn"
 
 signal download_progress(progress)
 signal status_updated(status,integrity)
 signal start_infection(on)
+signal cure_infection(on)
 
 func end_game():
 	var init = load(end_screen).instantiate()
+	add_child(init)
+	game_ended = true
+	
+func win_game():
+	var init = load(win_screen).instantiate()
+	init.game_manager = self
 	add_child(init)
 	game_ended = true
 
@@ -54,10 +79,11 @@ func start_virus(virus):
 	start_infection.emit(virus.infecting)
 
 func cure_virus(from):
+	infected.erase(from)
+	cure_infection.emit(from)
 	for virus in viruses:
 		if (!is_instance_valid(virus)): return
 		if virus.infecting == from:
-			infected.erase(virus.infecting)
 			virus.queue_free()
 
 # Called when the node enters the scene tree for the first time.dd
@@ -68,10 +94,18 @@ func _ready() -> void:
 
 func _process(_delta: float) -> void:
 	status_updated.emit(status,integrity)
-	download_usage = 20*progress_gain
+	download_usage = 20*progress_gain if download_paused == false else 0
+	$Taskbar/Money.text = str(money)+"ϑ"
+	
+	if progress >= 100 and !game_ended:
+		print("bimbimbambam")
+		win_game()
+	if integrity <= 0 and !game_ended:
+		end_game()
 
 func _on_download_timer_timeout() -> void:
-	progress+=progress_gain
+	if download_paused == false: 
+		progress+=progress_gain
 	download_progress.emit(progress)
 	
 func _on_passive_usage_timer_timeout() -> void:
@@ -85,11 +119,8 @@ func _on_passive_usage_timer_timeout() -> void:
 	for virus in viruses:
 		if (!is_instance_valid(virus)): return
 		status[virus.resource] += virus.usage * virus.severity
-	if status.cpu > 90 or status.ram > 90 or status.disk > 90 or status.temp > 90:
+	if status.cpu > default_damage_max+cpu_damage_diff or status.ram > default_damage_max+ram_damage_diff or status.disk > default_damage_max or status.temp > default_damage_max:
 		integrity-=10
-		
-	if integrity <= 0 and !game_ended:
-		end_game()
 
 func _on_virus_timer_timeout() -> void:
 	$VirusTimer.start(randi_range(5,virus_maximum_delay))

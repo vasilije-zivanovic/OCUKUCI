@@ -44,6 +44,7 @@ func delete_tab(tab):
 	if current_tab == pid:
 		close_all()
 	
+	if tab.name == "RentaPC": game_manager.download_paused = false
 	remove_tab(pid)
 	windows.remove_at(pid)
 	tab.queue_free()
@@ -54,7 +55,7 @@ func _on_tab_changed(tab: int) -> void:
 		windows[tab].visible = true
 
 func _on_tab_close_pressed(tab: int) -> void:
-	if (tab > windows.size()):
+	if (tab > windows.size()-1):
 		return
 	var t : WindowHandler = windows[tab]
 	t.close()

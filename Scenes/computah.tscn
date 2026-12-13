@@ -9,7 +9,10 @@
 [ext_resource type="Texture2D" uid="uid://grteokh53rna" path="res://Sprites/icon.svg" id="7_iy2f8"]
 [ext_resource type="Texture2D" uid="uid://vsqbq4lopdmr" path="res://Sprites/elgoog.png" id="8_6v6qm"]
 [ext_resource type="Texture2D" uid="uid://du5s5m4frjhob" path="res://Sprites/settings.png" id="9_5jits"]
+[ext_resource type="Texture2D" uid="uid://bovnyms10y71u" path="res://Sprites/notpad.png" id="10_pxgne"]
+[ext_resource type="Texture2D" uid="uid://btwwimlhaev1p" path="res://Sprites/rentapc.png" id="11_l68ia"]
 [ext_resource type="Script" uid="uid://bdncc702lufgh" path="res://Scripts/Windows/activation_text.gd" id="11_pxgne"]
+[ext_resource type="Texture2D" uid="uid://dh5vi0i8bhk8n" path="res://Sprites/buyingselling.png" id="12_u8xud"]
 
 [node name="Computah" type="Control" unique_id=2000798530 node_paths=PackedStringArray("tab_handler", "download_timer", "passive_usage_timer")]
 layout_mode = 3
@@ -23,8 +26,6 @@ script = ExtResource("1_iy2f8")
 tab_handler = NodePath("Taskbar/TabBar")
 download_timer = NodePath("DownloadTimer")
 passive_usage_timer = NodePath("PassiveUsageTimer")
-integrity = 1
-progress_gain = 1
 
 [node name="Wallpaper" type="Sprite2D" parent="." unique_id=280772685]
 position = Vector2(480, 269.99997)
@@ -59,6 +60,14 @@ deselect_enabled = true
 script = ExtResource("3_cth8c")
 dir = NodePath("../..")
 game_manager = NodePath("../..")
+
+[node name="Money" type="Label" parent="Taskbar" unique_id=5011850]
+layout_mode = 0
+offset_left = 910.0
+offset_top = 10.0
+offset_right = 950.0
+offset_bottom = 33.0
+text = "0ϑ"
 
 [node name="DownloadTimer" type="Timer" parent="." unique_id=2005680220]
 wait_time = 5.0
@@ -102,6 +111,30 @@ tab_handler = NodePath("../../Taskbar/TabBar")
 app_name = "Settings"
 window_path = "res://Scenes/Windows/settings.tscn"
 
+[node name="NotPad" type="TextureButton" parent="Apps" unique_id=752393806 node_paths=PackedStringArray("tab_handler")]
+layout_mode = 2
+texture_normal = ExtResource("10_pxgne")
+script = ExtResource("6_iy2f8")
+tab_handler = NodePath("../../Taskbar/TabBar")
+app_name = "NotPad"
+window_path = "res://Scenes/Windows/notpad.tscn"
+
+[node name="RentaPC" type="TextureButton" parent="Apps" unique_id=2012113424 node_paths=PackedStringArray("tab_handler")]
+layout_mode = 2
+texture_normal = ExtResource("11_l68ia")
+script = ExtResource("6_iy2f8")
+tab_handler = NodePath("../../Taskbar/TabBar")
+app_name = "RentaPC"
+window_path = "res://Scenes/Windows/rentapc.tscn"
+
+[node name="BS" type="TextureButton" parent="Apps" unique_id=877423267 node_paths=PackedStringArray("tab_handler")]
+layout_mode = 2
+texture_normal = ExtResource("12_u8xud")
+script = ExtResource("6_iy2f8")
+tab_handler = NodePath("../../Taskbar/TabBar")
+app_name = "buyingselling"
+window_path = "res://Scenes/Windows/shop.tscn"
+
 [node name="PassiveUsageTimer" type="Timer" parent="." unique_id=785401345]
 wait_time = 1.5
 
@@ -131,6 +164,9 @@ wait_time = 10.0
 [connection signal="pressed" from="Apps/DLMan" to="Apps/DLMan" method="_on_pressed"]
 [connection signal="pressed" from="Apps/ElgoogChoom" to="Apps/ElgoogChoom" method="_on_pressed"]
 [connection signal="pressed" from="Apps/Settings" to="Apps/Settings" method="_on_pressed"]
+[connection signal="pressed" from="Apps/NotPad" to="Apps/NotPad" method="_on_pressed"]
+[connection signal="pressed" from="Apps/RentaPC" to="Apps/RentaPC" method="_on_pressed"]
+[connection signal="pressed" from="Apps/BS" to="Apps/BS" method="_on_pressed"]
 [connection signal="timeout" from="PassiveUsageTimer" to="." method="_on_passive_usage_timer_timeout"]
 [connection signal="pressed" from="Activation" to="Activation" method="_on_pressed"]
 [connection signal="timeout" from="VirusTimer" to="." method="_on_virus_timer_timeout"]

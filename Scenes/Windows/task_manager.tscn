@@ -13,6 +13,7 @@ ram_bar = NodePath("RAM")
 disk_bar = NodePath("DISK")
 temp_bar = NodePath("FAN")
 integrity_bar = NodePath("INTEGRITY")
+infection_name = "notpad"
 
 [node name="Title" parent="." index="0" unique_id=742608365]
 offset_left = 24.0
@@ -34,6 +35,7 @@ offset_left = 56.0
 offset_top = 40.0
 offset_right = 192.0
 offset_bottom = 63.0
+allow_greater = true
 
 [node name="Title2" type="Label" parent="CPU" index="0" unique_id=1276490283]
 layout_mode = 0
@@ -51,6 +53,7 @@ offset_left = 56.0
 offset_top = 80.0
 offset_right = 192.0
 offset_bottom = 103.0
+allow_greater = true
 
 [node name="Title2" type="Label" parent="RAM" index="0" unique_id=14565336]
 layout_mode = 0
@@ -103,10 +106,10 @@ texture = ExtResource("4_dsvrn")
 
 [node name="INTEGRITY" type="ProgressBar" parent="." index="7" unique_id=2057309546]
 layout_mode = 0
-offset_left = 201.0
-offset_top = 119.0
-offset_right = 337.0
-offset_bottom = 142.0
+offset_left = 110.0
+offset_top = 121.0
+offset_right = 246.0
+offset_bottom = 144.0
 
 [node name="Title2" type="Label" parent="INTEGRITY" index="0" unique_id=656812853]
 layout_mode = 0
@@ -117,3 +120,18 @@ theme = ExtResource("2_hgxtn")
 text = "INTEGRITY"
 horizontal_alignment = 2
 vertical_alignment = 1
+
+[node name="Button" type="Button" parent="." index="8" unique_id=1373743187]
+layout_mode = 0
+offset_left = 301.0
+offset_top = 120.0
+offset_right = 415.0
+offset_bottom = 143.0
+text = "clear cache"
+
+[node name="Timer" type="Timer" parent="." index="9" unique_id=705895655]
+wait_time = 5.0
+one_shot = true
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

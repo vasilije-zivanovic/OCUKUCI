@@ -58,6 +58,19 @@ text = "antivirus.appimage"
 horizontal_alignment = 1
 vertical_alignment = 1
 
+[node name="Bandwith" type="Label" parent="." unique_id=1624247404]
+visible = false
+layout_mode = 0
+offset_left = 14.0
+offset_top = 180.0
+offset_right = 427.0
+offset_bottom = 201.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_font_sizes/font_size = 19
+text = "DOWNLOAD HALTED - NOT ENOUGH BANDWITH"
+horizontal_alignment = 1
+vertical_alignment = 1
+
 [node name="CheckButton" type="CheckButton" parent="." unique_id=382465735]
 layout_mode = 0
 offset_left = 10.0

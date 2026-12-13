@@ -4,7 +4,6 @@ extends Button
 @export var game_manager : GameManager
 
 func infected(on):
-	print(on)
 	if (on != infection_name): return
 	visible = true
 

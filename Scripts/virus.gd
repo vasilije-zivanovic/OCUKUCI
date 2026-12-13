@@ -10,7 +10,7 @@ var severity := 1.0
 @export var popup = "res://Scenes/Windows/popup.tscn"
 @export var game_manager : GameManager
 @export var tab_handler : TabHandler
-@export var effects = ["activate","browser"]
+@export var effects = ["notpad","browser","activate"]
 
 func popup_accepted():
 	severity+=0.2

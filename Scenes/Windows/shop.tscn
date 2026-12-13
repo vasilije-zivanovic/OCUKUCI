@@ -1,0 +1,157 @@
+[gd_scene format=3 uid="uid://wfu6fn7nhsrk"]
+
+[ext_resource type="PackedScene" uid="uid://dueys7n1vqagb" path="res://Scenes/Windows/testwindow.tscn" id="1_aas3k"]
+[ext_resource type="Script" uid="uid://bfjpgkktl5qf2" path="res://Scripts/Windows/shop.gd" id="2_1o1ay"]
+[ext_resource type="Texture2D" uid="uid://dh5vi0i8bhk8n" path="res://Sprites/buyingselling.png" id="2_g3eva"]
+[ext_resource type="Theme" uid="uid://dwt8h2w7x2gtk" path="res://Misc/computer.tres" id="3_j036c"]
+[ext_resource type="Texture2D" uid="uid://b7l4lyautrtpe" path="res://Sprites/calendar.webp" id="4_1o1ay"]
+
+[node name="Panel" unique_id=834333463 instance=ExtResource("1_aas3k")]
+script = ExtResource("2_1o1ay")
+
+[node name="Title" parent="." index="0" unique_id=742608365]
+offset_left = 28.0
+offset_top = 7.0
+offset_right = 116.0
+offset_bottom = 23.0
+text = "buyingselling"
+
+[node name="Logo" type="Sprite2D" parent="Title" index="0" unique_id=1268296138]
+position = Vector2(-10.999997, 9)
+scale = Vector2(0.30198318, 0.30540118)
+texture = ExtResource("2_g3eva")
+
+[node name="Flavor" type="Label" parent="." index="1" unique_id=531333332]
+layout_mode = 0
+offset_left = 30.0
+offset_top = 35.0
+offset_right = 152.0
+offset_bottom = 51.0
+theme = ExtResource("3_j036c")
+text = "newest:"
+
+[node name="ColorRect" type="ColorRect" parent="." index="3" unique_id=1582467223]
+layout_mode = 0
+offset_left = 7.0
+offset_top = 26.0
+offset_right = 431.0
+offset_bottom = 28.0
+color = Color(0.6015625, 0.6015625, 0.6015625, 0.41960785)
+
+[node name="Calendar" type="Sprite2D" parent="." index="4" unique_id=1591361398]
+position = Vector2(19.999992, 43.999996)
+scale = Vector2(0.05166661, 0.0516667)
+texture = ExtResource("4_1o1ay")
+
+[node name="GridContainer" type="GridContainer" parent="." index="5" unique_id=196324773]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 74.0
+offset_right = 427.0
+offset_bottom = 230.0
+theme_override_constants/h_separation = 6
+theme_override_constants/v_separation = 21
+columns = 4
+
+[node name="Adblocker" type="Button" parent="GridContainer" index="0" unique_id=1153324591]
+custom_minimum_size = Vector2(100, 30)
+custom_maximum_size = Vector2(100, 30)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.08031243, 0.17749578, 1)
+text = "50ϑ"
+
+[node name="Label" type="Label" parent="GridContainer/Adblocker" index="0" unique_id=828031296]
+layout_mode = 0
+offset_left = 1.0
+offset_top = -17.0
+offset_right = 99.0
+offset_bottom = -2.0
+text = "adblocker"
+horizontal_alignment = 1
+
+[node name="Scheduler" type="Button" parent="GridContainer" index="1" unique_id=984554765]
+custom_minimum_size = Vector2(100, 30)
+custom_maximum_size = Vector2(100, 30)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.08031243, 0.17749578, 1)
+text = "70ϑ"
+
+[node name="Label" type="Label" parent="GridContainer/Scheduler" index="0" unique_id=2020644101]
+layout_mode = 0
+offset_left = 1.0
+offset_top = -17.0
+offset_right = 99.0
+offset_bottom = -2.0
+text = "scheduler"
+horizontal_alignment = 1
+
+[node name="Ethernet" type="Button" parent="GridContainer" index="2" unique_id=1542236203]
+custom_minimum_size = Vector2(100, 30)
+custom_maximum_size = Vector2(100, 30)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.08031243, 0.17749578, 1)
+text = "70ϑ"
+
+[node name="Label" type="Label" parent="GridContainer/Ethernet" index="0" unique_id=1846184750]
+layout_mode = 0
+offset_left = 1.0
+offset_top = -17.0
+offset_right = 99.0
+offset_bottom = -2.0
+text = "ethernet"
+horizontal_alignment = 1
+
+[node name="Ddr4" type="Button" parent="GridContainer" index="3" unique_id=1188171647]
+custom_minimum_size = Vector2(100, 30)
+custom_maximum_size = Vector2(100, 30)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.08031243, 0.17749578, 1)
+text = "40ϑ"
+
+[node name="Label" type="Label" parent="GridContainer/Ddr4" index="0" unique_id=65224987]
+layout_mode = 0
+offset_left = 1.0
+offset_top = -17.0
+offset_right = 99.0
+offset_bottom = -2.0
+text = "ddr4"
+horizontal_alignment = 1
+
+[node name="More_cores" type="Button" parent="GridContainer" index="4" unique_id=234484240]
+custom_minimum_size = Vector2(100, 30)
+custom_maximum_size = Vector2(100, 30)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.08031243, 0.17749578, 1)
+text = "40ϑ"
+
+[node name="Label" type="Label" parent="GridContainer/More_cores" index="0" unique_id=1938493674]
+layout_mode = 0
+offset_left = 1.0
+offset_top = -17.0
+offset_right = 99.0
+offset_bottom = -2.0
+text = "more cores"
+horizontal_alignment = 1
+
+[node name="Ddr5" type="Button" parent="GridContainer" index="5" unique_id=162325089]
+custom_minimum_size = Vector2(100, 30)
+custom_maximum_size = Vector2(100, 30)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.08031243, 0.17749578, 1)
+text = "500ϑ"
+
+[node name="Label" type="Label" parent="GridContainer/Ddr5" index="0" unique_id=404189071]
+layout_mode = 0
+offset_left = 1.0
+offset_top = -17.0
+offset_right = 99.0
+offset_bottom = -2.0
+text = "ddr5"
+horizontal_alignment = 1
+
+[connection signal="pressed" from="GridContainer/Adblocker" to="." method="_on_adblocker_pressed"]
+[connection signal="pressed" from="GridContainer/Scheduler" to="." method="_on_scheduler_pressed"]
+[connection signal="pressed" from="GridContainer/Ethernet" to="." method="_on_ethernet_pressed"]
+[connection signal="pressed" from="GridContainer/Ddr4" to="." method="_on_ddr_4_pressed"]
+[connection signal="pressed" from="GridContainer/More_cores" to="." method="_on_more_cores_pressed"]
+[connection signal="pressed" from="GridContainer/Ddr5" to="." method="_on_ddr_5_pressed"]

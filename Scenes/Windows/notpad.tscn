@@ -1,0 +1,58 @@
+[gd_scene format=3 uid="uid://cuox047vw60nc"]
+
+[ext_resource type="PackedScene" uid="uid://dueys7n1vqagb" path="res://Scenes/Windows/testwindow.tscn" id="1_ef0a7"]
+[ext_resource type="Script" uid="uid://dhpfibl5hyox1" path="res://Scripts/Windows/notpad.gd" id="2_q3rte"]
+[ext_resource type="Theme" uid="uid://dwt8h2w7x2gtk" path="res://Misc/computer.tres" id="2_wibj0"]
+
+[node name="Panel" unique_id=834333463 instance=ExtResource("1_ef0a7")]
+script = ExtResource("2_q3rte")
+infection_name = "notpad"
+
+[node name="TextEdit" type="TextEdit" parent="." index="2" unique_id=1643406431]
+layout_mode = 0
+offset_left = 6.0
+offset_top = 29.0
+offset_right = 435.0
+offset_bottom = 231.0
+wrap_mode = 1
+
+[node name="Fail" type="Control" parent="." index="3" unique_id=1737189377]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Title2" type="Label" parent="Fail" index="0" unique_id=1973673276]
+layout_mode = 0
+offset_left = 13.0
+offset_top = 36.0
+offset_right = 238.0
+offset_bottom = 63.0
+theme = ExtResource("2_wibj0")
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+text = "ERROR"
+
+[node name="Title4" type="RichTextLabel" parent="Fail" index="1" unique_id=528984978]
+layout_mode = 0
+offset_left = 12.0
+offset_top = 104.0
+offset_right = 381.0
+offset_bottom = 191.0
+theme = ExtResource("2_wibj0")
+theme_override_colors/default_color = Color(1, 0.005488038, 0, 1)
+bbcode_enabled = true
+text = "try:
+- [b]clearing your cache[/b]
+- crying"
+
+[node name="Title3" type="Label" parent="Fail" index="2" unique_id=522645361]
+layout_mode = 0
+offset_left = 12.0
+offset_top = 63.0
+offset_right = 417.0
+offset_bottom = 96.0
+theme = ExtResource("2_wibj0")
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+text = "missing permissions to open file \"/home/pc/documents/notes.txt\""
+autowrap_mode = 2

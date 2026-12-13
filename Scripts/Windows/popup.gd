@@ -1,6 +1,6 @@
 extends WindowHandler
 
-var scams = ["your computer has virus","your family will die if you do not press ok","you have received 1,000,000$$$$!!!!@)#!(@)#(!)@","don't close this window","this is fbi we have your computer we know what you did","godot developers in your area","i am linus torvalds i want 9 million dollar to make linux kernel"]
+var scams = ["your computer has virus","your family will die if you do not press ok","you have received 1,000,000ϑϑϑ!!!!@)#!(@)#(!)@","don't close this window","this is fbi we have your computer we know what you did","godot developers in your area","i am linus torvalds i want 9 million dollar to make linux kernel","you've got mail!","hi im nigerian prince i need 1000ϑ to go back to my home country i will double money","free scholarship study harvard free now"]
 signal popup_accepted
 
 @export var max_x = 400

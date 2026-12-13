@@ -4,29 +4,24 @@
 [ext_resource type="Texture2D" uid="uid://vsqbq4lopdmr" path="res://Sprites/elgoog.png" id="2_3faki"]
 [ext_resource type="Script" uid="uid://dnnxqofs5ppc0" path="res://Scripts/Windows/browser.gd" id="2_y7wjh"]
 [ext_resource type="Theme" uid="uid://dwt8h2w7x2gtk" path="res://Misc/computer.tres" id="3_q3bu8"]
+[ext_resource type="Texture2D" uid="uid://cu7hnvpd44t16" path="res://Sprites/choom.jpg" id="5_fxiwi"]
+[ext_resource type="Texture2D" uid="uid://dq5hbed5h1na1" path="res://Sprites/teto.webp" id="6_1oqcn"]
 
 [node name="Panel" unique_id=834333463 instance=ExtResource("1_l0vhg")]
 script = ExtResource("2_y7wjh")
+infection_name = "browser"
 
 [node name="Title" parent="." index="0" unique_id=742608365]
 offset_left = 32.0
 offset_right = 145.0
 text = "elgoog choom"
 
-[node name="ColorRect" type="ColorRect" parent="." index="2" unique_id=1271688754]
-layout_mode = 0
-offset_left = 8.0
-offset_top = 56.0
-offset_right = 432.0
-offset_bottom = 58.0
-color = Color(0.6015625, 0.6015625, 0.6015625, 0.41960785)
-
-[node name="Logo" type="Sprite2D" parent="." index="3" unique_id=1257921685]
+[node name="Logo" type="Sprite2D" parent="." index="2" unique_id=1257921685]
 position = Vector2(16, 16)
 scale = Vector2(0.30198318, 0.30540118)
 texture = ExtResource("2_3faki")
 
-[node name="TabContainer" type="TabContainer" parent="." index="4" unique_id=1706025706]
+[node name="TabContainer" type="TabContainer" parent="." index="3" unique_id=1706025706]
 layout_mode = 0
 offset_left = 8.0
 offset_top = 32.0
@@ -42,6 +37,8 @@ tab_1/hidden = true
 tab_2/hidden = true
 tab_3/hidden = true
 tab_4/hidden = true
+tab_5/hidden = true
+tab_6/hidden = true
 
 [node name="Home" type="Control" parent="TabContainer" index="1" unique_id=1563346500]
 layout_mode = 2
@@ -176,7 +173,8 @@ offset_left = 120.0
 offset_top = 57.0
 offset_right = 296.0
 offset_bottom = 80.0
-placeholder_text = "0.0000"
+placeholder_text = "00000"
+alignment = 1
 keep_editing_on_text_submit = true
 
 [node name="Title2" type="Label" parent="TabContainer/Bank" index="1" unique_id=1970964344]
@@ -186,8 +184,9 @@ offset_top = 33.0
 offset_right = 312.0
 offset_bottom = 49.0
 theme = ExtResource("3_q3bu8")
-theme_override_colors/font_color = Color(1, 1, 1, 1)
-text = "enter money to withdraw"
+theme_override_colors/font_color = Color(1, 0, 0.03337574, 1)
+text = "confirm balance"
+horizontal_alignment = 1
 
 [node name="Button" type="Button" parent="TabContainer/Bank" index="2" unique_id=134489935]
 layout_mode = 0
@@ -195,7 +194,38 @@ offset_left = 160.0
 offset_top = 129.0
 offset_right = 255.0
 offset_bottom = 152.0
-text = "cancel"
+text = "submit"
+
+[node name="Choom" type="Control" parent="TabContainer" index="6" unique_id=158687284]
+visible = false
+layout_mode = 2
+metadata/_tab_index = 5
+
+[node name="Choom" type="Sprite2D" parent="TabContainer/Choom" index="0" unique_id=1724210643]
+position = Vector2(204, 89)
+scale = Vector2(0.5932203, 0.63983047)
+texture = ExtResource("5_fxiwi")
+
+[node name="Teto" type="Control" parent="TabContainer" index="7" unique_id=502388655]
+visible = false
+layout_mode = 2
+metadata/_tab_index = 6
+
+[node name="Choom" type="Sprite2D" parent="TabContainer/Teto" index="0" unique_id=1809844545]
+position = Vector2(99, 85)
+scale = Vector2(0.1392352, 0.13947883)
+texture = ExtResource("6_1oqcn")
+
+[node name="Title2" type="Label" parent="TabContainer/Teto" index="1" unique_id=2142040372]
+layout_mode = 0
+offset_left = 185.0
+offset_top = 63.0
+offset_right = 298.0
+offset_bottom = 121.0
+theme = ExtResource("3_q3bu8")
+theme_override_colors/font_color = Color(0.80784315, 0.26666668, 0.3529412, 1)
+theme_override_font_sizes/font_size = 43
+text = "ϑ"
 
 [connection signal="tab_changed" from="TabContainer" to="." method="_on_tab_container_tab_changed"]
 [connection signal="text_submitted" from="TabContainer/Home/LineEdit" to="." method="_on_line_edit_text_submitted"]
